@@ -4,6 +4,12 @@ Path of Building 简中汉化版的 **UOS / Linux 原生运行版本**。本仓�
 
 > Windows 汉化版请见姊妹仓库：[keiu/PathOfBuildingCN](https://github.com/keiu/PathOfBuildingCN)。本仓库只包含 UOS / Linux 相关内容，不含 Windows 引擎二进制（`.dll` / `SimpleGraphic.exe` / TGA 字库）。
 
+## 文档
+
+- [使用说明.md](使用说明.md) — 面向使用者：如何运行、输入中文、导入/分享构筑、常见问题。
+- [开发说明.md](开发说明.md) — 面向开发者：目录结构、构建流程、补丁机制、汉化流水线与协作约定。
+- [致谢与来源](#致谢与来源) — 本项目所基于的开源项目与数据源。
+
 ## 它是什么
 
 上游 PoB 使用 Windows 专用的 SimpleGraphic 引擎。本项目采用二次开发 `pobfrontend`（Qt5）的方式，在 UOS 20 / Linux 上原生运行 PoB 简中汉化版，复用 `src/` 下全套汉化 Lua 逻辑，中文显示走系统 CJK 字体而非 Windows 版 TGA 字库。
@@ -51,6 +57,24 @@ chmod +x run.sh
 ## 汉化工具链
 
 `tools/zh_pipeline.py` 是汉化校验/应用总入口（`--check` / `--apply` / `--report`）；`tools/zh_apply_corrections.py` 汇总人工修正。术语与译文来源优先级：官方天赋树 > poedb > 本地 CSV。
+
+## 致谢与来源
+
+本项目站在以下开源项目与数据社区的肩膀上，谨此致谢：
+
+| 项目 / 数据源 | 用途 | 链接 |
+|---|---|---|
+| **Path of Building Community** | 上游 PoB 本体、`src/` Lua 逻辑与数据，本项目为其简中汉化与移植 | https://github.com/PathOfBuildingCommunity/PathOfBuilding |
+| **ernstp/pobfrontend** | 原生 Qt 前端，本项目的 Linux 运行外壳基于其 **二次开发**（Qt5 分支，并针对中文输入、字体度量、新版 API、CJK 渲染等做了大量改造） | https://github.com/ernstp/pobfrontend |
+| **LuaJIT** | 脚本运行时 | https://luajit.org |
+| **Lua-cURLv3** | 网络/交易 API 支持（`lcurl.so`） | https://github.com/Lua-cURL/Lua-cURLv3 |
+| **lua-utf8** | UTF-8 字符串支持（`lua-utf8.so`） | https://github.com/starwing/luautf8 |
+| **Qt5** | GUI 与文本渲染框架 | https://www.qt.io |
+| **腾讯国服官方天赋树** | 天赋节点与术语的官方中文译名来源 | https://poe.game.qq.com/fullscreen-passive-skill-tree/ |
+| **poedb** | 词缀、传奇物品中英对照数据校对来源 | https://poedb.tw |
+| **Arch Linux AUR `path-of-building-community-git`** | `pobfrontend` + LuaJIT 原生构建与打包思路参考 | https://aur.archlinux.org/packages/path-of-building-community-git |
+
+`pobfrontend` 采用其上游许可证；Path of Building 与本项目源码遵循 GPL，见 [LICENSE.md](LICENSE.md)。本仓库的二次开发内容包括中文输入法支持、CJK 字体度量归一化、`l_PCall` 错误处理修复、`package.path` 修正、系统 LuaJIT 语法归一化等，具体补丁见 `tools/uos/patches/`。
 
 ## 许可
 
