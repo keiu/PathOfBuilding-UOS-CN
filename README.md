@@ -12,14 +12,15 @@ Path of Building 简中汉化版的 **UOS / Linux 原生运行版本**。本仓�
 
 ## 下载可运行版（推荐给使用者）
 
-无需克隆仓库或编译，直接到 [Releases](https://github.com/keiu/PathOfBuilding-UOS-CN/releases) 下载：
+无需克隆仓库或编译，直接到 [Releases](https://github.com/keiu/PathOfBuilding-UOS-CN/releases) 下载对应版本（如 `2.69.1`）的发布文件：
 
-- `PathOfBuildingCN-UOS-*_portable.tar.gz`：解压即用。解压后双击 `Path Of Building CN.desktop`，或执行 `./run.sh`。
-- `pathofbuilding-cn-uos_*_amd64.deb`：UOS / Debian 安装包，`sudo dpkg -i pathofbuilding-cn-uos_*_amd64.deb`，之后从应用菜单启动。
+- `PathOfBuilding-UOS-<版本号>-portable.tar.gz` / `.zip`：解压即得 `PathOfBuilding-UOS/` 文件夹（等同于本机 `~/PathOfBuilding-UOS`），双击 `Path Of Building CN.desktop` 或执行 `./run.sh` 即可运行。
+- `pathofbuilding-cn-uos_<版本号>_amd64.deb`：UOS / Debian 安装包，`sudo dpkg -i ...`，之后从应用菜单启动。
+- `SHA256SUMS`：下载后可用 `sha256sum -c SHA256SUMS` 校验完整性。
 
-下载包**只含运行时**：`src/`（PoB 的 Lua 程序本体与资源）、`runtime/`（前端二进制与依赖）、启动器、使用说明与许可证；**不含** `tools/`、`docs/`、`.git/` 等开发资产。
+下载包是**可直接运行的整包**：`src/`（PoB 程序本体）、`runtime/`（前端二进制与依赖）、启动器、使用说明、版本号文件；**不含** `tools/`、`docs/`、`.git/` 等开发资产。文件夹可任意移动或拷给别人，启动器位置无关。
 
-自动构建：push 到 `main` 或手动触发时，GitHub Actions 构建并上传 Artifacts（保留 90 天）；推送 `v*` tag 时自动创建 Release 并附带安装包。详见 [开发说明.md 第 9 节](开发说明.md#9-github-actions-自动构建)。
+自动构建：push 到 `main` 或手动触发时，GitHub Actions 构建并上传 Artifacts（保留 90 天）；推送任意 tag（如 `2.69.1` 或 `v2.69.1`）时自动在对应 Release 附带可运行整包。详见 [开发说明.md 第 9 节](开发说明.md#9-github-actions-自动构建)。
 
 ## 它是什么
 

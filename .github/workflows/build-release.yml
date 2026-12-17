@@ -3,7 +3,7 @@ name: 构建可运行发布包
 on:
   push:
     branches: [main]
-    tags: ['v*']
+    tags: ['*']
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   package:
-    name: 打包仅运行时版本
+    name: 打包可运行整包
     runs-on: ubuntu-latest
     steps:
       - name: 检出仓库
@@ -23,42 +23,57 @@ jobs:
         run: |
           command -v tar
           command -v gzip
+          command -v zip
           command -v dpkg-deb
           echo "Runner: $(. /etc/os-release && echo "$PRETTY_NAME")"
 
-      - name: 生成解压即用包与 .deb 安装包
+      - name: 解析版本号
+        id: ver
         env:
-          REF_VERSION: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || 'dev' }}
+          REF_NAME: ${{ github.ref_name }}
+          IS_TAG: ${{ startsWith(github.ref, 'refs/tags/') }}
           GITHUB_SHA: ${{ github.sha }}
         run: |
-          if [ "$REF_VERSION" = "dev" ]; then
+          if [ "$IS_TAG" = "true" ]; then
+            VERSION="${REF_NAME#v}"      # 兼容 v2.69.1 与 2.69.1
+          else
             # Debian 版本号必须以数字开头，不能用裸 "dev"
             VERSION="2.69.1-dev-${GITHUB_SHA:0:7}"
-          else
-            VERSION="${REF_VERSION#v}"
           fi
-          VERSION="$VERSION" bash tools/uos/package_runtime.sh
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "构建版本号：$VERSION"
+
+      - name: 生成解压即用整包（tar.gz + zip）与 .deb 安装包
+        env:
+          VERSION: ${{ steps.ver.outputs.version }}
+        run: VERSION="$VERSION" bash tools/uos/package_runtime.sh
 
       - name: 上传构建产物（Artifacts，保留 90 天）
         uses: actions/upload-artifact@v4
         with:
-          name: PathOfBuildingCN-UOS-runtime
+          name: PathOfBuilding-UOS-${{ steps.ver.outputs.version }}
           path: |
             dist/*.tar.gz
+            dist/*.zip
             dist/*.deb
             dist/SHA256SUMS
           if-no-files-found: error
           retention-days: 90
 
-      - name: 打 tag 时创建 Release 并附带安装包
+      - name: 打 tag 时发布 Release 并附带可运行整包
         if: startsWith(github.ref, 'refs/tags/')
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAG: ${{ github.ref_name }}
+          VERSION: ${{ steps.ver.outputs.version }}
         run: |
-          gh release create "$TAG" \
-            dist/*.tar.gz \
-            dist/*.deb \
-            dist/SHA256SUMS \
-            --title "Path of Building CN UOS 版 $TAG" \
-            --generate-notes
+          TITLE="Path of Building CN UOS 版 $VERSION"
+          NOTES="可直接下载的 UOS/Linux 可运行整包，解压后用 \\\`run.sh\\\` 或双击 \\\`.desktop\\\` 启动。\n\n- tar.gz / zip：解压得到 PathOfBuilding-UOS/ 文件夹，即用\n- .deb：sudo dpkg -i 安装\n- SHA256SUMS：校验文件完整性"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release edit "$TAG" --title "$TITLE" --notes "$NOTES"
+            gh release upload "$TAG" dist/*.tar.gz dist/*.zip dist/*.deb dist/SHA256SUMS --clobber
+          else
+            gh release create "$TAG" \
+              dist/*.tar.gz dist/*.zip dist/*.deb dist/SHA256SUMS \
+              --title "$TITLE" --notes "$NOTES"
+          fi

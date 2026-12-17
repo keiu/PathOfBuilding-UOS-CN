@@ -1,28 +1,30 @@
 #!/usr/bin/env bash
-# 生成「仅运行时」发布包：解压即用 tar.gz + .deb 安装包。
-# 只包含运行 PoB 必需的 src/（汉化 Lua 与资源）、runtime/（前端二进制与依赖）、
-# 启动器与使用说明；不包含 tools/、docs/、开发说明、.git 等开发资产。
+# 生成「可运行整包」发布物：解压即用 tar.gz + zip + .deb 安装包。
+# 解压后得到一个 PathOfBuilding-UOS/ 文件夹（等同于本机的 ~/PathOfBuilding-UOS），
+# 内含 src/（PoB 程序本体）、runtime/（前端二进制与依赖）、run.sh、桌面启动器、使用说明。
+# 不包含 tools/、docs/、开发说明、.git 等开发资产。
 #
 # 用法：
 #   bash tools/uos/package_runtime.sh
-#   VERSION=2.69.1-uos1 bash tools/uos/package_runtime.sh
-#   DIST=/tmp/out bash tools/uos/package_runtime.sh
+#   VERSION=2.69.1 bash tools/uos/package_runtime.sh
+#   DIST=/path/out bash tools/uos/package_runtime.sh
 #
-# 输出：dist/*.tar.gz、dist/*.deb、dist/SHA256SUMS
+# 输出：dist/*.tar.gz、dist/*.zip、dist/*.deb、dist/SHA256SUMS
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 DIST="${DIST:-$ROOT/dist}"
-VERSION="${VERSION:-2.69.1-uos1}"
+VERSION="${VERSION:-2.69.1}"
 PKG_NAME="pathofbuilding-cn-uos"
 ARCH="amd64"
-APP_DIR="PathOfBuildingCN-UOS"
+APP_DIR="PathOfBuilding-UOS"
 
 log() { printf '[package] %s\n' "$*"; }
 die() { printf '[package] ERROR: %s\n' "$*" >&2; exit 1; }
 
 command -v tar >/dev/null 2>&1 || die "缺少 tar"
 command -v gzip >/dev/null 2>&1 || die "缺少 gzip"
+command -v zip >/dev/null 2>&1 || die "缺少 zip（UOS: sudo apt install zip）"
 command -v dpkg-deb >/dev/null 2>&1 || die "缺少 dpkg-deb（Debian/UOS 上执行，或安装 dpkg-dev）"
 [ -d "$ROOT/runtime" ] || die "仓库中缺少 runtime/，请先完成 UOS 部署并把可运行文件提交入库"
 [ -d "$ROOT/src" ] || die "仓库中缺少 src/"
@@ -36,14 +38,14 @@ mkdir -p "$DIST/stage/$APP_DIR" "$DIST/tmp"
 export TMPDIR="$DIST/tmp"
 
 # ---------------------------------------------------------------------------
-# 1) 只复制运行时需要的内容
+# 1) 只复制可运行整包需要的内容（与 ~/PathOfBuilding-UOS 一致）
 #    src/ 虽是 Lua 脚本与数据，但它是 PoB 的程序本体（Launch.lua 等），
 #    因此属于运行时资产；tools/ 与 docs/ 才是这里要排除的开发源码与文档。
 # ---------------------------------------------------------------------------
-log "复制运行时资产（src/ + runtime/ + 启动器）"
+log "复制可运行整包（src/ + runtime/ + 启动器）"
 cp -a "$ROOT/runtime" "$DIST/stage/$APP_DIR/"
 cp -a "$ROOT/src" "$DIST/stage/$APP_DIR/"
-for f in run.sh "Path Of Building CN.desktop" 使用说明.md LICENSE.md; do
+for f in run.sh "Path Of Building CN.desktop" 使用说明.md; do
   [ -e "$ROOT/$f" ] || die "缺少必要文件：$f"
   cp -a "$ROOT/$f" "$DIST/stage/$APP_DIR/"
 done
@@ -56,6 +58,9 @@ rm -rf "$DIST/stage/$APP_DIR/src/Builds" \
        "$DIST/stage/$APP_DIR/src/imgui.ini"
 find "$DIST/stage" -type d -name '__pycache__' -prune -exec rm -rf {} + 2>/dev/null || true
 find "$DIST/stage" -type f \( -name '*.pyc' -o -name '*.log' -o -name '*.orig' -o -name '*.rej' \) -delete 2>/dev/null || true
+
+# 写入版本号文件，便于用户核对下载的是哪个版本
+printf '%s\n' "$VERSION" > "$DIST/stage/$APP_DIR/版本.txt"
 
 # ---------------------------------------------------------------------------
 # 2) 完整性校验：发布包必须能独立启动
@@ -80,9 +85,13 @@ done < <(find "$STAGE/src" -maxdepth 1 -type l)
 # ---------------------------------------------------------------------------
 # 3) 解压即用包（顶层保留一个文件夹，避免解压后散落当前目录）
 # ---------------------------------------------------------------------------
-TARBALL="$DIST/${APP_DIR}_${VERSION}_${ARCH}_portable.tar.gz"
-log "生成解压即用包：$TARBALL"
+TARBALL="$DIST/PathOfBuilding-UOS-${VERSION}-portable.tar.gz"
+log "生成 tar.gz 整包：$TARBALL"
 tar -I 'gzip -1' -cf "$TARBALL" -C "$DIST/stage" "$APP_DIR"
+
+ZIPFILE="$DIST/PathOfBuilding-UOS-${VERSION}-portable.zip"
+log "生成 zip 整包：$ZIPFILE"
+(cd "$DIST/stage" && zip -q -1 -r "$ZIPFILE" "$APP_DIR")
 
 # ---------------------------------------------------------------------------
 # 4) .deb 安装包（安装到 /opt，自动注册 /usr/bin 启动器与桌面入口）
@@ -106,13 +115,13 @@ Description: Path of Building CN (UOS/Linux native Qt runtime)
  Native Qt frontend; no Wine or Windows runtime required.
 EOF
 
-cat > "$DEBROOT/usr/bin/pathofbuilding-cn" <<'EOF'
+cat > "$DEBROOT/usr/bin/pathofbuilding-cn" <<EOF
 #!/usr/bin/env bash
-APP="/opt/PathOfBuildingCN-UOS"
-cd "$APP/src" || exit 1
-export POB_CJK_FONT="${POB_CJK_FONT:-Noto Sans CJK SC}"
-export QT_QPA_PLATFORM="${QT_QPA_PLATFORM:-xcb}"
-exec "$APP/runtime/pobfrontend" "$@"
+APP="/opt/$APP_DIR"
+cd "\$APP/src" || exit 1
+export POB_CJK_FONT="\${POB_CJK_FONT:-Noto Sans CJK SC}"
+export QT_QPA_PLATFORM="\${QT_QPA_PLATFORM:-xcb}"
+exec "\$APP/runtime/pobfrontend" "\$@"
 EOF
 chmod +x "$DEBROOT/usr/bin/pathofbuilding-cn"
 
@@ -139,8 +148,8 @@ dpkg-deb --root-owner-group -Zgzip -z6 --build "$DEBROOT" "$DEBFILE" >/dev/null
 # ---------------------------------------------------------------------------
 # 5) 校验和 + 清理中间目录
 # ---------------------------------------------------------------------------
-(cd "$DIST" && sha256sum *.tar.gz *.deb > SHA256SUMS)
+(cd "$DIST" && sha256sum *.tar.gz *.zip *.deb > SHA256SUMS)
 
 log "完成，产物："
 log "中间目录 $DIST/stage、$DIST/deb 已保留（CI 会随 job 结束自动清理；本地可自行删除）"
-ls -lh "$DIST"/*.tar.gz "$DIST"/*.deb "$DIST"/SHA256SUMS
+ls -lh "$DIST"/*.tar.gz "$DIST"/*.zip "$DIST"/*.deb "$DIST"/SHA256SUMS
