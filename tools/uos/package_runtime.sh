@@ -62,6 +62,14 @@ find "$DIST/stage" -type f \( -name '*.pyc' -o -name '*.log' -o -name '*.orig' -
 # 写入版本号文件，便于用户核对下载的是哪个版本
 printf '%s\n' "$VERSION" > "$DIST/stage/$APP_DIR/版本.txt"
 
+# 把版本号注入 Launch.lua 的内置常量：UOS 独立版没有 manifest.xml，
+# 程序靠该常量在左下角「关于」显示版本，避免出现 "Version: ?"。
+log "注入内置版本号 $VERSION -> Launch.lua"
+sed -i "s/local APP_VERSION = \"[^\"]*\"/local APP_VERSION = \"$VERSION\"/" \
+  "$DIST/stage/$APP_DIR/src/Launch.lua"
+grep -q "local APP_VERSION = \"$VERSION\"" "$DIST/stage/$APP_DIR/src/Launch.lua" \
+  || die "版本号注入失败：src/Launch.lua 中没有 APP_VERSION 常量"
+
 # ---------------------------------------------------------------------------
 # 2) 完整性校验：发布包必须能独立启动
 # ---------------------------------------------------------------------------

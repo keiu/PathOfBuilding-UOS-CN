@@ -7,6 +7,7 @@
 
 local startTime = GetTime()
 APP_NAME = "Path of Building"
+local APP_VERSION = "2.69.1"  -- 简中汉化：UOS 独立版无 manifest.xml 时的内置版本号（打包脚本会按发布版本注入）
 
 SetWindowTitle(APP_NAME)
 ConExecute("set vid_mode 8")
@@ -37,7 +38,7 @@ end
 function launch:OnInit()
 	self.devMode = false
 	self.installedMode = false
-	self.versionNumber = "?"
+	self.versionNumber = APP_VERSION or "?"
 	self.versionBranch = "?"
 	self.versionPlatform = "?"
 	self.lastUpdateCheck = GetTime()
