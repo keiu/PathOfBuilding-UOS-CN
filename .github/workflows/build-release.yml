@@ -29,8 +29,14 @@ jobs:
       - name: 生成解压即用包与 .deb 安装包
         env:
           REF_VERSION: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || 'dev' }}
+          GITHUB_SHA: ${{ github.sha }}
         run: |
-          VERSION="${REF_VERSION#v}"
+          if [ "$REF_VERSION" = "dev" ]; then
+            # Debian 版本号必须以数字开头，不能用裸 "dev"
+            VERSION="2.69.1-dev-${GITHUB_SHA:0:7}"
+          else
+            VERSION="${REF_VERSION#v}"
+          fi
           VERSION="$VERSION" bash tools/uos/package_runtime.sh
 
       - name: 上传构建产物（Artifacts，保留 90 天）
