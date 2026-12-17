@@ -24,5 +24,6 @@ tools/data/poedb/*.html
 *.swp
 
 # 构建产物（按需保留发布整包时不忽略 runtime/*.so / pobfrontend）
+dist/
 __pycache__/
 *.pyc

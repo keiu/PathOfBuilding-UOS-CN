@@ -28,7 +28,8 @@ sudo ./06_make_deb.sh      # 可选：打包 .deb
 - `03_build_modules.sh` — 针对 LuaJIT 编译三个 .so
 - `04_build_frontend.sh` — 调用 `patches/apply_patches.sh` 打补丁，meson 编译
 - `05_assemble_run.sh` — 组装 `<RUN_DIR>` 并启动验证
-- `06_make_deb.sh` — 生成 .deb
+- `06_make_deb.sh` — 生成 .deb（旧版，依赖声明仍为 Qt6；发布请用 `package_runtime.sh`）
+- `package_runtime.sh` — 从本仓库直接生成仅含运行时的 `portable.tar.gz` + `.deb`，GitHub Actions 自动构建也调用它
 - `patches/` — IME 中文输入、CJK 字体、缺失 API 的补丁
 - `config.sh` — 所有路径/版本变量集中在这里，**先按你的实际环境改**
 

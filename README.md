@@ -10,6 +10,17 @@ Path of Building 简中汉化版的 **UOS / Linux 原生运行版本**。本仓�
 - [开发说明.md](开发说明.md) — 面向开发者：目录结构、构建流程、补丁机制、汉化流水线与协作约定。
 - [致谢与来源](#致谢与来源) — 本项目所基于的开源项目与数据源。
 
+## 下载可运行版（推荐给使用者）
+
+无需克隆仓库或编译，直接到 [Releases](https://github.com/keiu/PathOfBuilding-UOS-CN/releases) 下载：
+
+- `PathOfBuildingCN-UOS-*_portable.tar.gz`：解压即用。解压后双击 `Path Of Building CN.desktop`，或执行 `./run.sh`。
+- `pathofbuilding-cn-uos_*_amd64.deb`：UOS / Debian 安装包，`sudo dpkg -i pathofbuilding-cn-uos_*_amd64.deb`，之后从应用菜单启动。
+
+下载包**只含运行时**：`src/`（PoB 的 Lua 程序本体与资源）、`runtime/`（前端二进制与依赖）、启动器、使用说明与许可证；**不含** `tools/`、`docs/`、`.git/` 等开发资产。
+
+自动构建：push 到 `main` 或手动触发时，GitHub Actions 构建并上传 Artifacts（保留 90 天）；推送 `v*` tag 时自动创建 Release 并附带安装包。详见 [开发说明.md 第 9 节](开发说明.md#9-github-actions-自动构建)。
+
 ## 它是什么
 
 上游 PoB 使用 Windows 专用的 SimpleGraphic 引擎。本项目采用二次开发 `pobfrontend`（Qt5）的方式，在 UOS 20 / Linux 上原生运行 PoB 简中汉化版，复用 `src/` 下全套汉化 Lua 逻辑，中文显示走系统 CJK 字体而非 Windows 版 TGA 字库。
