@@ -1,0 +1,5791 @@
+[
+ {
+  "key": "Variant: +2 AoE Gems + inc AoE",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: +2 Melee Gems + Strike Range",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: +2 Proj Gems + Pierce",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: 3.16.0",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: 3.19.0",
+  "files": [
+   "body.lua",
+   "shield.lua"
+  ],
+  "owners": [
+   "body.lua",
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Acceleration",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Accuracy Rating",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Action Speed",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Additional Curse",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Additional Exerted Attack",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Additional Minions + Minion Life",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Adds 1 Small Passive Skill",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Adds 3 Small Passive Skills",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Adds 5 Small Passive Skills",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Adds 7 Small Passive Skills",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Agony Damage",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Agony: Agony Damage",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Agony: Buff Effect",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Agony: Chaos Damage",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Agony: Chaos Resistance",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Agony: Skill Reservationwatcher",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Akoya (Chainbreaker)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Anger Aura Effect",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Animated Weapons",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Area Damage",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Area of Effect",
+  "files": [
+   "amulet.lua",
+   "belt.lua",
+   "helmet.lua",
+   "ring.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "belt.lua",
+   "helmet.lua",
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Armour and Evasion Rating",
+  "files": [
+   "quiver.lua"
+  ],
+  "owners": [
+   "quiver.lua"
+  ]
+ },
+ {
+  "key": "Variant: Armour during Soul Gain Prevention (Current)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Armour during Soul Gain Prevention (Pre 3.14)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Armour during Soul Gain Prevention (Pre 3.26)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Asenath (Dance with Death)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Ash: Ash: Skill Reservation",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Ash: Buff Effect",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Ash: Fire Damage",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Ash: Fire Resistance",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Ash: Max Resistance",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Attack Damage",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Attack Damage per Zombie",
+  "files": [
+   "staff.lua"
+  ],
+  "owners": [
+   "staff.lua"
+  ]
+ },
+ {
+  "key": "Variant: Attack Speed",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Attack Speed during Flask Effect",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Attack/Cast Speed",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Attack/Cast Speed if consumed corpse",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Attacks Cannot Be Blocked",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Attributes",
+  "files": [
+   "amulet.lua",
+   "jewel.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Avarius (Power of Purpose)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Avoid Chained Projectiles",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Avoid Elemental Damage Pre 3.16.0",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Avoid Elemental Damage Pre 3.26.0",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Axe",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Balbala (The Traitor)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Block per Skeleton",
+  "files": [
+   "staff.lua"
+  ],
+  "owners": [
+   "staff.lua"
+  ]
+ },
+ {
+  "key": "Variant: Brand Damage",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Brittle",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Brutal",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Buff Effect (Current)",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Buff Effect (Pre 3.11.0)",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Burning Ground Immune",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Cadiro (Supreme Decadence)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Caspiro (Supreme Ostentation)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Cast Speed",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Cast Speed during Flask Effect",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Cast Speed with Minion Skills",
+  "files": [
+   "quiver.lua"
+  ],
+  "owners": [
+   "quiver.lua"
+  ]
+ },
+ {
+  "key": "Variant: Chance to Freeze, Shock and Ignite",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Channelling Damage",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Chaos",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Chaos Damage",
+  "files": [
+   "amulet.lua",
+   "jewel.lua",
+   "ring.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "jewel.lua",
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Chaos Resistance",
+  "files": [
+   "jewel.lua",
+   "ring.lua"
+  ],
+  "owners": [
+   "jewel.lua",
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Charges cannot be stolen",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Chilled Ground Immune",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Chitus (Supreme Ego) (Pre 3.11.0)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Claw",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Cold",
+  "files": [
+   "amulet.lua",
+   "gloves.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "gloves.lua"
+  ]
+ },
+ {
+  "key": "Variant: Cold Penetration",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Cold and Chaos Resistances",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Cold and Chaos Resistances (Current)",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Cold and Chaos Resistances Pre 3.16.0",
+  "files": [
+   "helmet.lua",
+   "ring.lua"
+  ],
+  "owners": [
+   "helmet.lua",
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Cold and Chaos Resistances Pre 3.26.0",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Cold and Lightning Damage",
+  "files": [
+   "quiver.lua"
+  ],
+  "owners": [
+   "quiver.lua"
+  ]
+ },
+ {
+  "key": "Variant: Cold and Lightning Damage (Current)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Cold and Lightning Damage (Pre 3.14)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Cold and Lightning Damage (Pre 3.26)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Cold and Lightning taken as Fire",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Cold taken as Fire",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Cold taken as Lightning",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Crit Chance",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Crit Chance during Flask Effect",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Crit Multi during Flask Effect",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Crit Multiplier",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current (Armour)",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current (Armour/ES + ES)",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current (Armour/ES + Life)",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current (Armour/Evasion)",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current (Armour/Evasion/ES)",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current (Attacks)",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current (Conversion)",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current (Energy Shield)",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current (Evasion)",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current (Evasion/ES + ES)",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current (Evasion/ES + Life)",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current (Life/ES)",
+  "files": [
+   "mace.lua"
+  ],
+  "owners": [
+   "mace.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current (Life/Mana)",
+  "files": [
+   "mace.lua"
+  ],
+  "owners": [
+   "mace.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current (Mana/ES)",
+  "files": [
+   "mace.lua"
+  ],
+  "owners": [
+   "mace.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current (Penetration)",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current (Proliferation)",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current (Spells)",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current - Chance to avoid Ailments",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current - Crit Chance",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current - Elemental Damage",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current - Elemental Resistances",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current - Maximum Life",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current - Min Endurance Charge",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current - Min Frenzy Charge",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current - Min Power Charge",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Current - Minion Crit Multi",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Dagger",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Damage",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Damage Reduction",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Damage Taken is Leeched as Life",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Damage if consumed corpse",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Damage over Time Multiplier",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Defences from Shield",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Desecrated Ground Immune",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Deshret (Wind Dancer) (Pre 3.11.0)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Determination Aura Effect",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Dexterity",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Dexterity and Intelligence",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Dexterity and Intelligence (Current)",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Dexterity and Intelligence Pre 3.16.0",
+  "files": [
+   "helmet.lua",
+   "ring.lua"
+  ],
+  "owners": [
+   "helmet.lua",
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Dexterity and Intelligence Pre 3.26.0",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Dexterity and Quality Pre 3.16.0",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Dexterity/Strength",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Dexterity: Grace",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Dexterity: Haste",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Dexterity: Hatred",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Dexterity: Purity of Ice",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Diamond",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Discipline Aura Effect",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Dominus (Inner Conviction)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Doryani (Corrupted Soul)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Duration of Curses",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: ES on Kill",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Echoing",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Effect Duration",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Effect of non-Damaging Ailments",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Effect of non-Damaging Ailments Pre 3.16.0",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Elemental Ailment Duration",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Elemental Damage",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Elemental Resistances",
+  "files": [
+   "belt.lua",
+   "jewel.lua"
+  ],
+  "owners": [
+   "belt.lua",
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Endurance",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Endurance Charge on Kill",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Enemies Cannot Leech Life",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Energy Shield",
+  "files": [
+   "belt.lua",
+   "jewel.lua",
+   "ring.lua"
+  ],
+  "owners": [
+   "belt.lua",
+   "jewel.lua",
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Energy Shield Regen (Current)",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Energy Shield and Life (Current)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Energy Shield and Life (Pre 3.14)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Energy Shield and Life (Pre 3.26)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Envy",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Evasion Rating",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Evasion Rating and Energy Shield",
+  "files": [
+   "quiver.lua"
+  ],
+  "owners": [
+   "quiver.lua"
+  ]
+ },
+ {
+  "key": "Variant: Extra Pierces",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Fire",
+  "files": [
+   "amulet.lua",
+   "gloves.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "gloves.lua"
+  ]
+ },
+ {
+  "key": "Variant: Fire Penetration",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Fire and Chaos Resistances",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Fire and Chaos Resistances (Current)",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Fire and Chaos Resistances Pre 3.16.0",
+  "files": [
+   "helmet.lua",
+   "ring.lua"
+  ],
+  "owners": [
+   "helmet.lua",
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Fire and Chaos Resistances Pre 3.26.0",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Fire and Cold Damage",
+  "files": [
+   "quiver.lua"
+  ],
+  "owners": [
+   "quiver.lua"
+  ]
+ },
+ {
+  "key": "Variant: Fire and Cold Damage (Current)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Fire and Cold Damage (Pre 3.14)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Fire and Cold Damage (Pre 3.26)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Fire and Lightning Damage",
+  "files": [
+   "quiver.lua"
+  ],
+  "owners": [
+   "quiver.lua"
+  ]
+ },
+ {
+  "key": "Variant: Fire and Lightning Damage (Current)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Fire and Lightning Damage (Pre 3.14)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Fire and Lightning Damage (Pre 3.26)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Fire taken as Cold",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Fire taken as Lightning",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Focus Ailment Duration Pre 3.16.0",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Focus Ailment Duration Pre 3.19.0",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Focus Ailment Duration Pre 3.22.0",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Focus Ailment Duration Pre 3.26.0",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Focus Shock Nearby Enemies",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Focus Shock Nearby Enemies Pre 3.16.0",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Focus Spell Trigger Pre 3.16.0",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Focus Spell Trigger Pre 3.26.0",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Freeze",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Freeze Enemies when Hit",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Frenzy",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Frenzy Charge on Kill",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Gain Physical as random Element",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Global Crit Chance",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Global Defences",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Global Physical Damage",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Gloom",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Grace Aura Effect",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Grant Elusive",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Greater Freezing",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Greater Shocking",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Greater Skeletal",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Hatred Aura Effect",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Herald Gem Levels",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Holy Armaments",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Ice: Buff Effect",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Ice: Cold Damage",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Ice: Cold Resistance",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Ice: Max Resistance",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Ice: Skill Reservation",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Ignite",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Ignite Leech",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Ignite Spread",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Ignited enemies have Malediction",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Ignore Phys. Dmg. Reduction",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Ignore Physical Damage Reduction",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Ignore resistances",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Impale Chance (Current)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Impale Chance (Pre 3.13.0)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Impale Effect (Current)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Impale Effect (Pre 3.13.0)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Impale Overwhelm (Current)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Impale Overwhelm (Pre 3.13.0)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Impenetrable",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Inc Corpse Life",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Inc Evasion while Focused",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Incarnation of Dread: Random Shrine",
+  "files": [
+   "claw.lua"
+  ],
+  "owners": [
+   "claw.lua"
+  ]
+ },
+ {
+  "key": "Variant: Incarnation of Fear: Moonfall",
+  "files": [
+   "claw.lua"
+  ],
+  "owners": [
+   "claw.lua"
+  ]
+ },
+ {
+  "key": "Variant: Incarnation of Neglect: +1 Poison",
+  "files": [
+   "claw.lua"
+  ],
+  "owners": [
+   "claw.lua"
+  ]
+ },
+ {
+  "key": "Variant: Intelligence",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Intelligence and Quality Pre 3.16.0",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Intelligence/Dexterity",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Intelligence: Clarity",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Intelligence: Discipline",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Intelligence: Malevolence",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Intelligence: Purity of Elements",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Intelligence: Purity of Lightning",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Intelligence: Wrath",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Intelligence: Zealotry",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Item Quantity",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Item Quantity (Pre 3.25.0)",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Item Rarity",
+  "files": [
+   "belt.lua",
+   "flask.lua"
+  ],
+  "owners": [
+   "belt.lua",
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Kaom (Strength of Blood)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Kiloava (Glancing Blows) (Pre 3.11.0)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Large Ring",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Less souls",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Level of Socketed Support Gems (Current)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Level of Socketed Support Gems (Pre 3.14)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Level of Socketed Support Gems (Pre 3.26)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Life",
+  "files": [
+   "amulet.lua",
+   "belt.lua",
+   "jewel.lua",
+   "ring.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "belt.lua",
+   "jewel.lua",
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Life + Mana Regen",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Life Regen",
+  "files": [
+   "amulet.lua",
+   "flask.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Life Regen per Zombie",
+  "files": [
+   "staff.lua"
+  ],
+  "owners": [
+   "staff.lua"
+  ]
+ },
+ {
+  "key": "Variant: Life and Mana Regen",
+  "files": [
+   "quiver.lua"
+  ],
+  "owners": [
+   "quiver.lua"
+  ]
+ },
+ {
+  "key": "Variant: Life as Extra Armour",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Life on Kill",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Lightning",
+  "files": [
+   "amulet.lua",
+   "gloves.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "gloves.lua"
+  ]
+ },
+ {
+  "key": "Variant: Lightning Penetration",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Lightning and Chaos Resistances",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Lightning and Chaos Resistances (Current)",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Lightning and Chaos Resistances Pre 3.16.0",
+  "files": [
+   "helmet.lua",
+   "ring.lua"
+  ],
+  "owners": [
+   "helmet.lua",
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Lightning and Chaos Resistances Pre 3.26.0",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Lightning taken as Cold",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Lightning taken as Fire",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Living Lightning",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Lucky Crit Chance while Focused (Current)",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Lucky Damage",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Mace",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Malevolence Aura Effect",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Mana",
+  "files": [
+   "amulet.lua",
+   "jewel.lua",
+   "ring.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "jewel.lua",
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Mana + Life Regen",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Mana Regen",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Mana Regen per Spectre",
+  "files": [
+   "staff.lua"
+  ],
+  "owners": [
+   "staff.lua"
+  ]
+ },
+ {
+  "key": "Variant: Mana and Life Regen",
+  "files": [
+   "quiver.lua"
+  ],
+  "owners": [
+   "quiver.lua"
+  ]
+ },
+ {
+  "key": "Variant: Mana on Kill",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Mark Effect",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Massive",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Massive Ring (Uber)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Maven: Lucky Damage",
+  "files": [
+   "claw.lua"
+  ],
+  "owners": [
+   "claw.lua"
+  ]
+ },
+ {
+  "key": "Variant: Max Resistance",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Maxarius (Transcendence)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Maximum Cold Resistance",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Maximum Endurance Charges",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Maximum Fire Resistance",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Maximum Frenzy Charges",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Maximum Lightning Resistance",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Maximum Number of Spectres (Current)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Maximum Power Charges",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Maximum Spectres",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Maximum number of Raised Zombies",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Mazcotl (Immortal Ambition)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Medium Ring",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Medved (The Unbreaking Circle)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Mine Laying Speed Pre 3.16.0",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Mine Laying Speed Pre 3.26.0",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Minimum Endurance Charges",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Minimum Endurance Charges Pre 3.16.0",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Minimum Frenzy Charges",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Minimum Frenzy Charges Pre 3.16.0",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Minimum Power Charges",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Minimum Power Charges Pre 3.16.0",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Minion Attack Speed affects you",
+  "files": [
+   "quiver.lua"
+  ],
+  "owners": [
+   "quiver.lua"
+  ]
+ },
+ {
+  "key": "Variant: Minion Attack and Cast Speed",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Minion Cast Speed affects you",
+  "files": [
+   "quiver.lua"
+  ],
+  "owners": [
+   "quiver.lua"
+  ]
+ },
+ {
+  "key": "Variant: Minion Damage affects you",
+  "files": [
+   "quiver.lua"
+  ],
+  "owners": [
+   "quiver.lua"
+  ]
+ },
+ {
+  "key": "Variant: Minion Damage over Time Multiplier",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Minion Damage per Spectre",
+  "files": [
+   "staff.lua"
+  ],
+  "owners": [
+   "staff.lua"
+  ]
+ },
+ {
+  "key": "Variant: Minions Accuracy Rating",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Minions are Aggressive",
+  "files": [
+   "quiver.lua"
+  ],
+  "owners": [
+   "quiver.lua"
+  ]
+ },
+ {
+  "key": "Variant: More Damage",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Movement Speed",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Movement Speed during Flask Effect",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Murderous: Fortify",
+  "files": [
+   "gloves.lua"
+  ],
+  "owners": [
+   "gloves.lua"
+  ]
+ },
+ {
+  "key": "Variant: Murderous: Intimidate",
+  "files": [
+   "gloves.lua"
+  ],
+  "owners": [
+   "gloves.lua"
+  ]
+ },
+ {
+  "key": "Variant: Murderous: Rage",
+  "files": [
+   "gloves.lua"
+  ],
+  "owners": [
+   "gloves.lua"
+  ]
+ },
+ {
+  "key": "Variant: Nasima (Second Sight)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: No Enemy Pen",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: No Monster Suppress",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Non-Curse Aura Effect",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: One Abyssal Socket",
+  "files": [
+   "gloves.lua",
+   "helmet.lua"
+  ],
+  "owners": [
+   "gloves.lua",
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: One Abyssal Socket (Current)",
+  "files": [
+   "body.lua",
+   "boots.lua",
+   "helmet.lua"
+  ],
+  "owners": [
+   "body.lua",
+   "boots.lua",
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: One Abyssal Socket (Pre 3.12.0)",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: One Abyssal Socket (Pre 3.21.0)",
+  "files": [
+   "body.lua",
+   "boots.lua",
+   "helmet.lua"
+  ],
+  "owners": [
+   "body.lua",
+   "boots.lua",
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: One Modifier remaining",
+  "files": [
+   "claw.lua"
+  ],
+  "owners": [
+   "claw.lua"
+  ]
+ },
+ {
+  "key": "Variant: Physical",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Physical Damage Reduction",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Physical Damage Reduction while Focused",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Physical Damage can Ignite",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Power",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Power Charge on Kill",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 1.0.0",
+  "files": [
+   "axe.lua",
+   "belt.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "ring.lua",
+   "shield.lua",
+   "sword.lua"
+  ],
+  "owners": [
+   "axe.lua",
+   "belt.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "ring.lua",
+   "shield.lua",
+   "sword.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 1.1.0",
+  "files": [
+   "belt.lua",
+   "boots.lua",
+   "dagger.lua",
+   "flask.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "ring.lua",
+   "shield.lua"
+  ],
+  "owners": [
+   "belt.lua",
+   "boots.lua",
+   "dagger.lua",
+   "flask.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "ring.lua",
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 1.1.2",
+  "files": [
+   "bow.lua"
+  ],
+  "owners": [
+   "bow.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 1.2.0",
+  "files": [
+   "body.lua",
+   "bow.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "mace.lua",
+   "quiver.lua",
+   "ring.lua"
+  ],
+  "owners": [
+   "body.lua",
+   "bow.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "mace.lua",
+   "quiver.lua",
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 1.2.3",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 1.3.0",
+  "files": [
+   "amulet.lua",
+   "axe.lua",
+   "belt.lua",
+   "body.lua",
+   "claw.lua",
+   "dagger.lua",
+   "flask.lua",
+   "helmet.lua",
+   "shield.lua",
+   "sword.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "axe.lua",
+   "belt.lua",
+   "body.lua",
+   "claw.lua",
+   "dagger.lua",
+   "flask.lua",
+   "helmet.lua",
+   "shield.lua",
+   "sword.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 2.0.0",
+  "files": [
+   "amulet.lua",
+   "axe.lua",
+   "belt.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "claw.lua",
+   "dagger.lua",
+   "flask.lua",
+   "helmet.lua",
+   "mace.lua",
+   "quiver.lua",
+   "ring.lua",
+   "shield.lua",
+   "staff.lua",
+   "sword.lua",
+   "wand.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "axe.lua",
+   "belt.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "claw.lua",
+   "dagger.lua",
+   "flask.lua",
+   "helmet.lua",
+   "mace.lua",
+   "quiver.lua",
+   "ring.lua",
+   "shield.lua",
+   "staff.lua",
+   "sword.lua",
+   "wand.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 2.1.0",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 2.2.0",
+  "files": [
+   "amulet.lua",
+   "bow.lua",
+   "claw.lua",
+   "dagger.lua",
+   "flask.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "ring.lua",
+   "sword.lua",
+   "wand.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "bow.lua",
+   "claw.lua",
+   "dagger.lua",
+   "flask.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "ring.lua",
+   "sword.lua",
+   "wand.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 2.2.0 (Attacks)",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 2.2.0 (Conversion)",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 2.2.0 (Penetration)",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 2.2.0 (Spells)",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 2.27.0",
+  "files": [
+   "wand.lua"
+  ],
+  "owners": [
+   "wand.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 2.28.0",
+  "files": [
+   "mace.lua"
+  ],
+  "owners": [
+   "mace.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 2.3.0",
+  "files": [
+   "mace.lua",
+   "wand.lua"
+  ],
+  "owners": [
+   "mace.lua",
+   "wand.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 2.4.0",
+  "files": [
+   "bow.lua",
+   "mace.lua",
+   "ring.lua"
+  ],
+  "owners": [
+   "bow.lua",
+   "mace.lua",
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 2.5.0",
+  "files": [
+   "amulet.lua",
+   "bow.lua",
+   "flask.lua",
+   "gloves.lua",
+   "jewel.lua",
+   "quiver.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "bow.lua",
+   "flask.lua",
+   "gloves.lua",
+   "jewel.lua",
+   "quiver.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 2.6.0",
+  "files": [
+   "amulet.lua",
+   "axe.lua",
+   "belt.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "claw.lua",
+   "dagger.lua",
+   "fishing.lua",
+   "flask.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "mace.lua",
+   "quiver.lua",
+   "ring.lua",
+   "shield.lua",
+   "staff.lua",
+   "sword.lua",
+   "wand.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "axe.lua",
+   "belt.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "claw.lua",
+   "dagger.lua",
+   "fishing.lua",
+   "flask.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "mace.lua",
+   "quiver.lua",
+   "ring.lua",
+   "shield.lua",
+   "staff.lua",
+   "sword.lua",
+   "wand.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.0.0",
+  "files": [
+   "amulet.lua",
+   "axe.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "claw.lua",
+   "dagger.lua",
+   "flask.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "mace.lua",
+   "quiver.lua",
+   "ring.lua",
+   "shield.lua",
+   "staff.lua",
+   "sword.lua",
+   "wand.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "axe.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "claw.lua",
+   "dagger.lua",
+   "flask.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "mace.lua",
+   "quiver.lua",
+   "ring.lua",
+   "shield.lua",
+   "staff.lua",
+   "sword.lua",
+   "wand.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.0.0 (Armour)",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.0.0 (Armour/ES + ES)",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.0.0 (Armour/ES + Life)",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.0.0 (Armour/Evasion)",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.0.0 (Armour/Evasion/ES)",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.0.0 (Attacks)",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.0.0 (Conversion)",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.0.0 (Energy Shield)",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.0.0 (Evasion)",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.0.0 (Evasion/ES + ES)",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.0.0 (Evasion/ES + Life)",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.0.0 (Penetration)",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.0.0 (Spells)",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.1.0",
+  "files": [
+   "body.lua",
+   "bow.lua",
+   "jewel.lua",
+   "shield.lua"
+  ],
+  "owners": [
+   "body.lua",
+   "bow.lua",
+   "jewel.lua",
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.10.0",
+  "files": [
+   "amulet.lua",
+   "body.lua",
+   "bow.lua",
+   "flask.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "shield.lua",
+   "sword.lua",
+   "wand.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "body.lua",
+   "bow.lua",
+   "flask.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "shield.lua",
+   "sword.lua",
+   "wand.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.11.0",
+  "files": [
+   "amulet.lua",
+   "axe.lua",
+   "belt.lua",
+   "boots.lua",
+   "bow.lua",
+   "claw.lua",
+   "dagger.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "mace.lua",
+   "ring.lua",
+   "shield.lua",
+   "staff.lua",
+   "sword.lua",
+   "wand.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "axe.lua",
+   "belt.lua",
+   "boots.lua",
+   "bow.lua",
+   "claw.lua",
+   "dagger.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "mace.lua",
+   "ring.lua",
+   "shield.lua",
+   "staff.lua",
+   "sword.lua",
+   "wand.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.11.0 (Cold and Chaos Resistances)",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.11.0 (Dexterity and Intelligence)",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.11.0 (Energy Shield Regen)",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.11.0 (Fire and Chaos Resistances)",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.11.0 (Life Regen)",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.11.0 (Life/ES)",
+  "files": [
+   "mace.lua"
+  ],
+  "owners": [
+   "mace.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.11.0 (Life/Mana)",
+  "files": [
+   "mace.lua"
+  ],
+  "owners": [
+   "mace.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.11.0 (Light and Chaos Resistances)",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.11.0 (Lucky Crit Chance while Focused)",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.11.0 (Mana/ES)",
+  "files": [
+   "mace.lua"
+  ],
+  "owners": [
+   "mace.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.11.0 (Strength and Dexterity)",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.11.0 (Strength and Intelligence)",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.11.0 (Trap Throwing Speed)",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.11.1",
+  "files": [
+   "sword.lua"
+  ],
+  "owners": [
+   "sword.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.12.0",
+  "files": [
+   "amulet.lua",
+   "axe.lua",
+   "belt.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "axe.lua",
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.13.0",
+  "files": [
+   "axe.lua",
+   "staff.lua"
+  ],
+  "owners": [
+   "axe.lua",
+   "staff.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.14.0",
+  "files": [
+   "amulet.lua",
+   "belt.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "claw.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "quiver.lua",
+   "shield.lua",
+   "sword.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "belt.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "claw.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "quiver.lua",
+   "shield.lua",
+   "sword.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.14.0 (Conversion)",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.14.0 (Spells)",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.15.0",
+  "files": [
+   "amulet.lua",
+   "flask.lua",
+   "mace.lua",
+   "staff.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "flask.lua",
+   "mace.lua",
+   "staff.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.15.0 (Attacks)",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.15.0 (Penetration)",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.15.0 (Spells)",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.16.0",
+  "files": [
+   "amulet.lua",
+   "axe.lua",
+   "belt.lua",
+   "body.lua",
+   "boots.lua",
+   "dagger.lua",
+   "flask.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "ring.lua",
+   "shield.lua",
+   "sword.lua",
+   "wand.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "axe.lua",
+   "belt.lua",
+   "body.lua",
+   "boots.lua",
+   "dagger.lua",
+   "flask.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "ring.lua",
+   "shield.lua",
+   "sword.lua",
+   "wand.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.16.0 Crit Chance",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.17.0",
+  "files": [
+   "belt.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "quiver.lua",
+   "ring.lua",
+   "shield.lua",
+   "sword.lua"
+  ],
+  "owners": [
+   "belt.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "quiver.lua",
+   "ring.lua",
+   "shield.lua",
+   "sword.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.19.0",
+  "files": [
+   "amulet.lua",
+   "belt.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "claw.lua",
+   "dagger.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "mace.lua",
+   "ring.lua",
+   "shield.lua",
+   "sword.lua",
+   "wand.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "belt.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "claw.lua",
+   "dagger.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "mace.lua",
+   "ring.lua",
+   "shield.lua",
+   "sword.lua",
+   "wand.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.2.0",
+  "files": [
+   "amulet.lua",
+   "flask.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.20.0",
+  "files": [
+   "amulet.lua",
+   "axe.lua",
+   "body.lua",
+   "bow.lua",
+   "claw.lua",
+   "dagger.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "mace.lua",
+   "ring.lua",
+   "sword.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "axe.lua",
+   "body.lua",
+   "bow.lua",
+   "claw.lua",
+   "dagger.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "mace.lua",
+   "ring.lua",
+   "sword.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.21.0",
+  "files": [
+   "amulet.lua",
+   "axe.lua",
+   "belt.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "claw.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "shield.lua",
+   "sword.lua",
+   "wand.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "axe.lua",
+   "belt.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "claw.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "shield.lua",
+   "sword.lua",
+   "wand.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.23.0",
+  "files": [
+   "amulet.lua",
+   "body.lua",
+   "boots.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "mace.lua",
+   "sword.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "body.lua",
+   "boots.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "mace.lua",
+   "sword.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.24.0",
+  "files": [
+   "amulet.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "shield.lua",
+   "sword.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "shield.lua",
+   "sword.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.24.0 (Life/ES)",
+  "files": [
+   "mace.lua"
+  ],
+  "owners": [
+   "mace.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.24.0 (Life/Mana)",
+  "files": [
+   "mace.lua"
+  ],
+  "owners": [
+   "mace.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.24.0 (Mana/ES)",
+  "files": [
+   "mace.lua"
+  ],
+  "owners": [
+   "mace.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.25.0",
+  "files": [
+   "amulet.lua",
+   "axe.lua",
+   "belt.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "flask.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "mace.lua",
+   "ring.lua",
+   "shield.lua",
+   "staff.lua",
+   "sword.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "axe.lua",
+   "belt.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "flask.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "mace.lua",
+   "ring.lua",
+   "shield.lua",
+   "staff.lua",
+   "sword.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.26",
+  "files": [
+   "flask.lua",
+   "jewel.lua"
+  ],
+  "owners": [
+   "flask.lua",
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.26 Crit Chance",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.26 Movement Speed/Stun Avoidance",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.27.0",
+  "files": [
+   "amulet.lua",
+   "mace.lua",
+   "wand.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "mace.lua",
+   "wand.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.27.0 One Abyssal Socket",
+  "files": [
+   "gloves.lua"
+  ],
+  "owners": [
+   "gloves.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.27.0 Two Abyssal Sockets",
+  "files": [
+   "gloves.lua"
+  ],
+  "owners": [
+   "gloves.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.28.0",
+  "files": [
+   "axe.lua",
+   "bow.lua",
+   "claw.lua",
+   "dagger.lua",
+   "gloves.lua",
+   "jewel.lua",
+   "mace.lua",
+   "ring.lua",
+   "staff.lua"
+  ],
+  "owners": [
+   "axe.lua",
+   "bow.lua",
+   "claw.lua",
+   "dagger.lua",
+   "gloves.lua",
+   "jewel.lua",
+   "mace.lua",
+   "ring.lua",
+   "staff.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.29.0",
+  "files": [
+   "amulet.lua",
+   "axe.lua",
+   "body.lua",
+   "dagger.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "mace.lua",
+   "quiver.lua",
+   "ring.lua",
+   "shield.lua",
+   "staff.lua",
+   "sword.lua",
+   "wand.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "axe.lua",
+   "body.lua",
+   "dagger.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "mace.lua",
+   "quiver.lua",
+   "ring.lua",
+   "shield.lua",
+   "staff.lua",
+   "sword.lua",
+   "wand.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.3.0",
+  "files": [
+   "bow.lua",
+   "jewel.lua"
+  ],
+  "owners": [
+   "bow.lua",
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.30.0",
+  "files": [
+   "body.lua",
+   "helmet.lua",
+   "quiver.lua",
+   "shield.lua"
+  ],
+  "owners": [
+   "body.lua",
+   "helmet.lua",
+   "quiver.lua",
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.37.0",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.4.0",
+  "files": [
+   "amulet.lua",
+   "axe.lua",
+   "boots.lua",
+   "bow.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "mace.lua",
+   "shield.lua",
+   "wand.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "axe.lua",
+   "boots.lua",
+   "bow.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "mace.lua",
+   "shield.lua",
+   "wand.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.5.0",
+  "files": [
+   "amulet.lua",
+   "axe.lua",
+   "belt.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "dagger.lua",
+   "flask.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "mace.lua",
+   "quiver.lua",
+   "ring.lua",
+   "shield.lua",
+   "staff.lua",
+   "sword.lua",
+   "wand.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "axe.lua",
+   "belt.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "dagger.lua",
+   "flask.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "mace.lua",
+   "quiver.lua",
+   "ring.lua",
+   "shield.lua",
+   "staff.lua",
+   "sword.lua",
+   "wand.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.6.0",
+  "files": [
+   "axe.lua",
+   "body.lua",
+   "gloves.lua"
+  ],
+  "owners": [
+   "axe.lua",
+   "body.lua",
+   "gloves.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.7.0",
+  "files": [
+   "axe.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "claw.lua",
+   "dagger.lua",
+   "flask.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "mace.lua",
+   "shield.lua",
+   "staff.lua",
+   "sword.lua",
+   "wand.lua"
+  ],
+  "owners": [
+   "axe.lua",
+   "body.lua",
+   "boots.lua",
+   "bow.lua",
+   "claw.lua",
+   "dagger.lua",
+   "flask.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "mace.lua",
+   "shield.lua",
+   "staff.lua",
+   "sword.lua",
+   "wand.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.8.0",
+  "files": [
+   "amulet.lua",
+   "body.lua",
+   "jewel.lua",
+   "ring.lua",
+   "shield.lua",
+   "staff.lua",
+   "sword.lua",
+   "wand.lua"
+  ],
+  "owners": [
+   "amulet.lua",
+   "body.lua",
+   "jewel.lua",
+   "ring.lua",
+   "shield.lua",
+   "staff.lua",
+   "sword.lua",
+   "wand.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre 3.9.0",
+  "files": [
+   "body.lua",
+   "bow.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "ring.lua"
+  ],
+  "owners": [
+   "body.lua",
+   "bow.lua",
+   "gloves.lua",
+   "helmet.lua",
+   "jewel.lua",
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Pre.3.19.0",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Prismatic Ring]]",
+  "files": [
+   "Generated.lua"
+  ],
+  "owners": [
+   "Generated.lua"
+  ]
+ },
+ {
+  "key": "Variant: Proj. Speed",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Projectile Speed",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Fire: Cold",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Fire: Cold Pre 3.16.0",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Fire: Cold Pre 3.29.0",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Fire: Fire",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Fire: Fire Pre 3.16.0",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Fire: Fire Pre 3.29.0",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Fire: Lightning",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Fire: Lightning Pre 3.16.0",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Fire: Lightning Pre 3.29.0",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Ice: Cold",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Ice: Cold Pre 3.16.0",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Ice: Cold Pre 3.29.0",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Ice: Fire",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Ice: Fire Pre 3.16.0",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Ice: Fire Pre 3.29.0",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Ice: Lightning",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Ice: Lightning Pre 3.16.0",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Ice: Lightning Pre 3.29.0",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Lightning: Cold",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Lightning: Cold Pre 3.16.0",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Lightning: Cold Pre 3.29.0",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Lightning: Fire",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Lightning: Fire Pre 3.16.0",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Lightning: Fire Pre 3.29.0",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Lightning: Lightning",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Lightning: Lightning Pre 3.16.0",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity of Lightning: Lightning Pre 3.29.0",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity: Buff Effect",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity: Damage Reduction",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity: Physical Damage",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity: Sentinel Damage",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Purity: Skill Reservation",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Raised Spectres",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Raised Spiders",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Raised Zombies",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Rakiata (Tempered by War)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Reduced Curse Effect",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Reduced Extra Damage from Crits",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Reduced Reflected Damage Taken",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Reflect Immune",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Regain Souls",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Replenishing",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Resistance",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Resonating",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Rhoa Current",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Rhoa Pre 3.26",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Ruby Ring",
+  "files": [
+   "Generated.lua"
+  ],
+  "owners": [
+   "Generated.lua"
+  ]
+ },
+ {
+  "key": "Variant: Sap",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Sapphire Ring",
+  "files": [
+   "Generated.lua"
+  ],
+  "owners": [
+   "Generated.lua"
+  ]
+ },
+ {
+  "key": "Variant: Scorch",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Searching: Blind",
+  "files": [
+   "gloves.lua"
+  ],
+  "owners": [
+   "gloves.lua"
+  ]
+ },
+ {
+  "key": "Variant: Searching: Maim",
+  "files": [
+   "gloves.lua"
+  ],
+  "owners": [
+   "gloves.lua"
+  ]
+ },
+ {
+  "key": "Variant: Searching: Onslaught",
+  "files": [
+   "gloves.lua"
+  ],
+  "owners": [
+   "gloves.lua"
+  ]
+ },
+ {
+  "key": "Variant: Searing Exarch: Triple Damage",
+  "files": [
+   "claw.lua"
+  ],
+  "owners": [
+   "claw.lua"
+  ]
+ },
+ {
+  "key": "Variant: Sentinel Damage",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Sentinels of Absolution",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Sentinels of Dominance",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Sentinels of Purity",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Shaper's Despair",
+  "files": [
+   "staff.lua"
+  ],
+  "owners": [
+   "staff.lua"
+  ]
+ },
+ {
+  "key": "Variant: Shaper's Devastation",
+  "files": [
+   "staff.lua"
+  ],
+  "owners": [
+   "staff.lua"
+  ]
+ },
+ {
+  "key": "Variant: Shaper's Ire",
+  "files": [
+   "staff.lua"
+  ],
+  "owners": [
+   "staff.lua"
+  ]
+ },
+ {
+  "key": "Variant: Shaper: +1 Projectile",
+  "files": [
+   "claw.lua"
+  ],
+  "owners": [
+   "claw.lua"
+  ]
+ },
+ {
+  "key": "Variant: Shock",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Shocked Ground Immune",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Sirus: Body Transfiguration",
+  "files": [
+   "claw.lua"
+  ],
+  "owners": [
+   "claw.lua"
+  ]
+ },
+ {
+  "key": "Variant: Sirus: Mind Transfiguration",
+  "files": [
+   "claw.lua"
+  ],
+  "owners": [
+   "claw.lua"
+  ]
+ },
+ {
+  "key": "Variant: Sirus: Soul Transfiguration",
+  "files": [
+   "claw.lua"
+  ],
+  "owners": [
+   "claw.lua"
+  ]
+ },
+ {
+  "key": "Variant: Skill Cost",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Skill Cost (Pre 3.29.0)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Skill Gem Levels",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Skill Gem Quality",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Skill Reservation (Current)",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Skill Reservation (Pre 3.11.0)",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Small Ring",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Snake Current",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Snake Pre 3.26",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Soul Gain Prevention Duration",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Spectre Additional Projectiles (Current)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Spectre Flat Crit (Current)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Spectre Increased AoE (Current)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Spectre Max Resistances (Current)",
+  "files": [
+   "shield.lua"
+  ],
+  "owners": [
+   "shield.lua"
+  ]
+ },
+ {
+  "key": "Variant: Speed per Raging Spirit",
+  "files": [
+   "staff.lua"
+  ],
+  "owners": [
+   "staff.lua"
+  ]
+ },
+ {
+  "key": "Variant: Spell Damage",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Spell Damage per Skeleton",
+  "files": [
+   "staff.lua"
+  ],
+  "owners": [
+   "staff.lua"
+  ]
+ },
+ {
+  "key": "Variant: Strength",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Strength and Dexterity",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Strength and Dexterity (Current)",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Strength and Dexterity Pre 3.16.0",
+  "files": [
+   "helmet.lua",
+   "ring.lua"
+  ],
+  "owners": [
+   "helmet.lua",
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Strength and Dexterity Pre 3.26.0",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Strength and Intelligence",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Strength and Intelligence (Current)",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Strength and Intelligence Pre 3.16.0",
+  "files": [
+   "helmet.lua",
+   "ring.lua"
+  ],
+  "owners": [
+   "helmet.lua",
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Strength and Intelligence Pre 3.26.0",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Strength and Quality Pre 3.16.0",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Strength/Intelligence",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Strength: Anger",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Strength: Determination",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Strength: Pride",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Strength: Purity of Fire",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Strength: Vitality",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Stun Avoidance",
+  "files": [
+   "flask.lua"
+  ],
+  "owners": [
+   "flask.lua"
+  ]
+ },
+ {
+  "key": "Variant: Summoned Golems",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Summoned Holy Relics",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Summoned Phantasms",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Summoned Raging Spirits",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Summoned Reapers",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Summoned Skeletons",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Summoned Spectral Wolves",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Sword",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Tailwind",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Take no Crit Damage if Recharge",
+  "files": [
+   "helmet.lua"
+  ],
+  "owners": [
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: The Eater of Worlds: Frenzy Charge",
+  "files": [
+   "claw.lua"
+  ],
+  "owners": [
+   "claw.lua"
+  ]
+ },
+ {
+  "key": "Variant: Three Abyssal Sockets (Current)",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Thunder: Buff Effect",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Thunder: Lightning Damage",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Thunder: Lightning Resistance",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Thunder: Max Resistance",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Thunder: Skill Reservation",
+  "files": [
+   "ring.lua"
+  ],
+  "owners": [
+   "ring.lua"
+  ]
+ },
+ {
+  "key": "Variant: Topaz Ring",
+  "files": [
+   "Generated.lua"
+  ],
+  "owners": [
+   "Generated.lua"
+  ]
+ },
+ {
+  "key": "Variant: Totem Damage",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Trap Throwing Speed (Current)",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Two Abyssal Socket",
+  "files": [
+   "gloves.lua"
+  ],
+  "owners": [
+   "gloves.lua"
+  ]
+ },
+ {
+  "key": "Variant: Two Abyssal Sockets",
+  "files": [
+   "gloves.lua",
+   "helmet.lua"
+  ],
+  "owners": [
+   "gloves.lua",
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Two Abyssal Sockets (Current)",
+  "files": [
+   "body.lua",
+   "boots.lua",
+   "helmet.lua"
+  ],
+  "owners": [
+   "body.lua",
+   "boots.lua",
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Two Abyssal Sockets (Pre 3.12.0)",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Two Abyssal Sockets (Pre 3.21.0)",
+  "files": [
+   "body.lua",
+   "boots.lua",
+   "helmet.lua"
+  ],
+  "owners": [
+   "body.lua",
+   "boots.lua",
+   "helmet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Two Modifiers remaining",
+  "files": [
+   "claw.lua"
+  ],
+  "owners": [
+   "claw.lua"
+  ]
+ },
+ {
+  "key": "Variant: Two-Stone Ring (Cold/Lightning)",
+  "files": [
+   "Generated.lua"
+  ],
+  "owners": [
+   "Generated.lua"
+  ]
+ },
+ {
+  "key": "Variant: Two-Stone Ring (Fire/Cold)",
+  "files": [
+   "Generated.lua"
+  ],
+  "owners": [
+   "Generated.lua"
+  ]
+ },
+ {
+  "key": "Variant: Two-Stone Ring (Fire/Lightning)",
+  "files": [
+   "Generated.lua"
+  ],
+  "owners": [
+   "Generated.lua"
+  ]
+ },
+ {
+  "key": "Variant: Two-Toned Boots (Armour/Energy Shield)",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Two-Toned Boots (Armour/Evasion)",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Two-Toned Boots (Evasion/Energy Shield)",
+  "files": [
+   "boots.lua"
+  ],
+  "owners": [
+   "boots.lua"
+  ]
+ },
+ {
+  "key": "Variant: Uber Elder: Random Extra Damage",
+  "files": [
+   "claw.lua"
+  ],
+  "owners": [
+   "claw.lua"
+  ]
+ },
+ {
+  "key": "Variant: Uhtred (Celestial Mathematics)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Unaffected by Ignite",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Ursa Current",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Ursa Pre 3.26",
+  "files": [
+   "body.lua"
+  ],
+  "owners": [
+   "body.lua"
+  ]
+ },
+ {
+  "key": "Variant: Utility Flask Charges",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Venarius (The Agnostic) (Pre 3.11.0)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Venarius: Full Life Leech",
+  "files": [
+   "claw.lua"
+  ],
+  "owners": [
+   "claw.lua"
+  ]
+ },
+ {
+  "key": "Variant: Very Large Ring",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Victario (Supreme Grandstanding)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Vorana (Black Scythe Training)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Withered Effect",
+  "files": [
+   "amulet.lua"
+  ],
+  "owners": [
+   "amulet.lua"
+  ]
+ },
+ {
+  "key": "Variant: Wrath Aura Effect",
+  "files": [
+   "belt.lua"
+  ],
+  "owners": [
+   "belt.lua"
+  ]
+ },
+ {
+  "key": "Variant: Xibaqua (Divine Flesh)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ },
+ {
+  "key": "Variant: Zerphi (Eternal Youth) (Pre 3.11.0)",
+  "files": [
+   "jewel.lua"
+  ],
+  "owners": [
+   "jewel.lua"
+  ]
+ }
+]

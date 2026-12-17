@@ -1,0 +1,2410 @@
+{
+ "A": [],
+ "B": [],
+ "C": [
+  {
+   "file": "CalcTips.lua",
+   "key": "This controls the calculation of the stats shown in this tab.\nThe stats in the sidebar are always shown in Effective DPS mode, regardless of this setting.\n\nUnbuffed: No auras, buffs, or other support skills or effects will apply. This is equivalent to standing in town.\nBuffed: Aura and buff skills apply. This is equivalent to standing in your hideout with auras and buffs turned on.\nIn Combat: Charges and combat buffs such as Onslaught will also apply. This will show your character sheet stats in combat.\nEffective DPS: Curses and enemy properties (such as resistances and status conditions) will also apply. This estimates your true DPS.",
+   "value": "此设置控制本页所显示属性的计算方式。\n侧边栏中的属性始终按有效 DPS 模式显示，不受此设置影响。\n\n无增益：不应用任何光环、增益或其他辅助技能与效果，等同于站在城镇中。\n增益后：应用光环与增益技能，等同于站在藏身处并开启光环与增益。\n战斗中：还会应用充能球以及狂怒等战斗增益，显示角色面板在战斗中的属性。\n有效 DPS：还会应用诅咒与敌人属性（如抗性与异常状态），估算你的真实 DPS。",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": "The stats in the sidebar are always shown in Effective DPS mode, regardless of this setting.",
+   "value": "侧边栏中的统计数据总是以有效DPS模式显示，无论此设置如何。",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": "In Combat: Charges and combat buffs such as Onslaught will also apply. This will show your character sheet stats in combat.",
+   "value": "战斗状态: 受到充能球和战斗BUFF如【猛攻】的影响。这将表现你的人物在战斗中的统计数据。",
+   "words": [
+    "BUFF"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": "Effective DPS: Curses and enemy properties (such as resistances and status conditions) will also apply. This estimates your true DPS.",
+   "value": "有效 DPS: 受到诅咒和敌人属性(例如敌人的抗性和状态条件)影响。这表现了估算出的你的真实DPS。",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": "Compare Build",
+   "value": "对比BD",
+   "words": [
+    "BD"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": "Best Bleed DPS",
+   "value": "最佳流血DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": "Best Burning Ground DPS",
+   "value": "最佳燃烧地面DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": "Best Caustic Ground DPS",
+   "value": "最佳腐蚀地面DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": "Best Ignite DPS",
+   "value": "最佳点燃DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": "Full Culling DPS",
+   "value": "完整处决DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": "Full Decay DPS",
+   "value": "完整凋零DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": "Full DoT DPS",
+   "value": "完整持续伤害DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": "Full Impale DPS",
+   "value": "完整穿刺DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": "Full Poison DPS",
+   "value": "完整中毒DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": "POB only applies this modifier when ES > Total incoming damage.",
+   "value": "PoB 仅在能量护盾大于承受总伤害时应用此修正。",
+   "words": [
+    "PoB"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": "DPS reported assuming Self-Cast",
+   "value": "报告的 DPS 假设为自主施法",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": "Average Ignite DPS:",
+   "value": "平均点燃DPS：",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": " * PvP multiplier",
+   "value": " 乘 PvP加成",
+   "words": [
+    "PvP"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": "Total Bleed DPS:",
+   "value": "总流血DPS：",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": "DPS Range:",
+   "value": "DPS 范围：",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": " DPS",
+   "value": " DPS",
+   "words": [
+    " DPS"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": "Effective DPS modifier:",
+   "value": "有效DPS修正:",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": "Current build:",
+   "value": "当前BD名称：",
+   "words": [
+    "BD"
+   ]
+  },
+  {
+   "file": "CalcTips.lua",
+   "key": "Current build:^7",
+   "value": "当前BD名称：",
+   "words": [
+    "BD"
+   ]
+  },
+  {
+   "file": "CalcsLists.lua",
+   "key": "MCM",
+   "value": "MCM",
+   "words": [
+    "MCM"
+   ]
+  },
+  {
+   "file": "CalcsLists.lua",
+   "key": "effective DPS modifier",
+   "value": "有效 DPS 修正",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "CalcsLists.lua",
+   "key": "effective DPS modifier from enemy debuffs",
+   "value": "来自敌人减益的有效 DPS 修正",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "Common.lua",
+   "key": "UI scaling override:",
+   "value": "UI缩放覆盖:",
+   "words": [
+    "UI"
+   ]
+  },
+  {
+   "file": "Common.lua",
+   "key": "PC国服",
+   "value": "PC国服",
+   "words": [
+    "PC"
+   ]
+  },
+  {
+   "file": "Common.lua",
+   "key": "^8PoB Community Fork",
+   "value": "^8PoB 社区分叉版",
+   "words": [
+    "PoB"
+   ]
+  },
+  {
+   "file": "Common.lua",
+   "key": "Tip: Hold Shift to display a tooltip for the granted skill.",
+   "value": "提示：按住 Shift 显示所赋予技能的提示。",
+   "words": [
+    "Shift"
+   ]
+  },
+  {
+   "file": "Common.lua",
+   "key": "Tip: Hold Shift to display a tooltip for the granted skills.",
+   "value": "提示：按住 Shift 显示所赋予技能的提示。",
+   "words": [
+    "Shift"
+   ]
+  },
+  {
+   "file": "Common.lua",
+   "key": "^x80A080Tip: Hold Shift to display a tooltip for the granted skill.",
+   "value": "^x80A080提示：按住 Shift 显示所赋予技能的提示。",
+   "words": [
+    "Shift"
+   ]
+  },
+  {
+   "file": "Common.lua",
+   "key": "^x80A080Tip: Hold Shift to display a tooltip for the granted skills.",
+   "value": "^x80A080提示：按住 Shift 显示所赋予技能的提示。",
+   "words": [
+    "Shift"
+   ]
+  },
+  {
+   "file": "Common.lua",
+   "key": "Tip: Press Ctrl+D to disable the display of stat differences.",
+   "value": "提示: 可使用 Ctrl+D 关闭差异统计.",
+   "words": [
+    "Ctrl"
+   ]
+  },
+  {
+   "file": "Common.lua",
+   "key": "^x80A080Tip: Press Ctrl+D to disable the display of stat differences.",
+   "value": "^x80A080提示：按 Ctrl+D 关闭属性差异显示。",
+   "words": [
+    "Ctrl"
+   ]
+  },
+  {
+   "file": "Common.lua",
+   "key": "Tip: Hold Ctrl to hide this tooltip.",
+   "value": "提示:按住Ctrl以隐藏此提示",
+   "words": [
+    "Ctrl"
+   ]
+  },
+  {
+   "file": "Common.lua",
+   "key": "^x80A080Tip: Hold Ctrl to hide this tooltip.",
+   "value": "^x80A080提示：按住 Ctrl 隐藏此提示框。",
+   "words": [
+    "Ctrl"
+   ]
+  },
+  {
+   "file": "Common.lua",
+   "key": "Tip: Hold Shift or Ctrl to hide this tooltip.",
+   "value": "提示:按住Shift或Ctrl以隐藏此提示",
+   "words": [
+    "Ctrl",
+    "Shift"
+   ]
+  },
+  {
+   "file": "Common.lua",
+   "key": "^x80A080Tip: Hold Shift or Ctrl to hide this tooltip.",
+   "value": "^x80A080提示：按住 Shift 或 Ctrl 隐藏此提示框。",
+   "words": [
+    "Ctrl",
+    "Shift"
+   ]
+  },
+  {
+   "file": "Common.lua",
+   "key": "Tip: Press Ctrl+C to copy this node's text.",
+   "value": "提示：按 Ctrl+C 复制此节点的文本。",
+   "words": [
+    "Ctrl"
+   ]
+  },
+  {
+   "file": "Common.lua",
+   "key": "^x80A080Tip: Press Ctrl+C to copy this node's text.",
+   "value": "^x80A080提示：按 Ctrl+C 复制此节点的文本。",
+   "words": [
+    "Ctrl"
+   ]
+  },
+  {
+   "file": "Common.lua",
+   "key": "Tip: To reach this node by a different path, hold Shift, then trace the path and click this node",
+   "value": "提示: 选择其它到达这个天赋的路径,请按住 Shift 键,然后鼠标选择路径并单击确认",
+   "words": [
+    "Shift"
+   ]
+  },
+  {
+   "file": "Common.lua",
+   "key": "^x80A080Tip: To reach this node by a different path, hold Shift, then trace the path and click this node",
+   "value": "^x80A080提示：若要通过其他路径到达此节点，请按住 Shift，然后追踪路径并点击此节点",
+   "words": [
+    "Shift"
+   ]
+  },
+  {
+   "file": "Common.lua",
+   "key": "You can copy/paste socket groups using Ctrl+C and Ctrl+V.",
+   "value": "支持“Ctrl+C”：复制）、“Ctrl+V”：粘贴）",
+   "words": [
+    "Ctrl"
+   ]
+  },
+  {
+   "file": "Common.lua",
+   "key": "Ctrl + Click to enable/disable socket groups.",
+   "value": "支持“Ctrl + 鼠标左键”：启用/禁用技能石组",
+   "words": [
+    "Ctrl"
+   ]
+  },
+  {
+   "file": "Common.lua",
+   "key": "Ctrl + Right click to include/exclude in FullDPS calculations.",
+   "value": "支持“Ctrl + 鼠标右键”：增加/去除FullDPS计算",
+   "words": [
+    "Ctrl",
+    "FullDPS"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "For Effective DPS",
+   "value": "有效DPS相关",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "Standard Boss",
+   "value": "标准Boss",
+   "words": [
+    "Boss"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "PvP damage scaling in effect",
+   "value": "启用PvP 伤害调整",
+   "words": [
+    "PvP"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "Augyre rotating buff:",
+   "value": "【占星】的轮换buff:",
+   "words": [
+    "buff"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "PvP Tvalue override (ms):",
+   "value": "PvP时间值覆盖（毫秒）：",
+   "words": [
+    "PvP"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "Custom PvP Damage multiplier percent:",
+   "value": "自定义PVP伤害加成百分比:",
+   "words": [
+    "PVP"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "Is the enemy a Boss?",
+   "value": "敌人是否是BOSS?",
+   "words": [
+    "BOSS"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "Boss Skill Preset",
+   "value": "Boss技能预设",
+   "words": [
+    "Boss"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "The enemy will automatically be considered to be Unique if they are a Boss,",
+   "value": "如果敌人是Boss，他们会自动被认为是传奇敌人，",
+   "words": [
+    "Boss"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "Cruelty is a buff provided by Cruelty Support which grants",
+   "value": "【凌厉】是【凌厉】辅助技能石提供的一个buff，",
+   "words": [
+    "buff"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "Affects the DPS of Perforate in Blood Stance.",
+   "value": "影响血姿态下穿孔的DPS。",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "Configure the radius of an enemy hitbox to calculate some area overlapping (shotgunning) effects.",
+   "value": "配置单个敌人的受击体积(hitbox)用以计算一些范围(霰弹)效应.",
+   "words": [
+    "hitbox"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "The default level for normal enemies and standard bosses is 83.",
+   "value": "普通敌人和普通Boss的默认等级是83。",
+   "words": [
+    "Boss"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "The default level for pinnacle bosses is 84, and the default level for uber pinnacle bosses is 85.",
+   "value": "巅峰Boss的默认级别是84，而终极巅峰Boss的默认级别是85。",
+   "words": [
+    "Boss"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "Total DPS calculation since Absolution cannot inherently shotgun.",
+   "value": "总DPS计算不正确，因为赦免本身无法散射。",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "Total DPS calculation since Dominating Blow cannot inherently shotgun.",
+   "value": "总DPS计算不正确，因为支配打击本身无法散射。",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "Total DPS calculation since Holy Strike cannot inherently shotgun.",
+   "value": "总DPS计算不正确，因为神圣打击本身无法散射。",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "This option prevents EE from being reset by the hit damage of your main skill.",
+   "value": "此选项可防止【元素之相】(EE)被你主技能的击中伤害重置。",
+   "words": [
+    "EE"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "This multiplies the damage of a given skill in pvp, for instance any with damage multiplier specific to pvp (from skill or support or item like sire of shards)",
+   "value": "这将在pvp中为特定技能的伤害进行加成，例如任何特定于pvp的伤害加成(来自技能或支持或破碎传承者等物品)",
+   "words": [
+    "pvp"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "This option enables Manastorm's Lightning Damage Buff.",
+   "value": "^xFFFFFF此选项使得【魔力风暴】的附加^xADAA47闪电^7伤害buff生效。",
+   "words": [
+    "buff"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "This will enable the Fanaticism buff itself. (Grants 75% more cast speed, reduced skill cost, and increased area of effect)",
+   "value": "这将使【欣喜若狂】buff生效。(使得施法速度总增75%，技能消耗减少75%，效果范围提高75%)",
+   "words": [
+    "buff"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "Bosses' damage is monster damage scaled to an average damage of their attacks",
+   "value": "boss的伤害按敌人攻击伤害的平均伤害缩放而得",
+   "words": [
+    "boss"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "Bosses' armour and evasion multiplier are calculated using the average of the boss type",
+   "value": "Boss的护甲和闪避加成根据Boss类型的平均值计算",
+   "words": [
+    "Boss"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "Standard Boss adds the following modifiers:",
+   "value": "标准 Boss 将会应用以下修正:",
+   "words": [
+    "Boss"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "Used to fill in defaults for specific boss skills if the boss config is not set",
+   "value": "如果没有设置boss配置则用于填充特定boss技能的默认值",
+   "words": [
+    "boss"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "Bosses' damage is modified by roll range configuration, defaulted at a 70% roll, at the normal monster level for your character level (capped at 85)",
+   "value": "boss的伤害是根据掷骰范围的配置来修改的，默认为70%的掷骰，在你的角色级别的普通敌人级别(上限85)",
+   "words": [
+    "boss"
+   ]
+  },
+  {
+   "file": "ConfigOptions.lua",
+   "key": "\tIt is three separate hits, and has a large DoT effect.  Neither is taken into account here.  ",
+   "value": "是三次独立的击中，并且有很强的DoT效果。这里两者都没有考虑在内。",
+   "words": [
+    "DoT"
+   ]
+  },
+  {
+   "file": "DisplayStats.lua",
+   "key": "PvP Average Hit",
+   "value": "PvP 平均击中伤害",
+   "words": [
+    "PvP"
+   ]
+  },
+  {
+   "file": "DisplayStats.lua",
+   "key": "PvP Average Damage",
+   "value": "PvP 平均伤害",
+   "words": [
+    "PvP"
+   ]
+  },
+  {
+   "file": "DisplayStats.lua",
+   "key": "Max Eff. KF Attack Rate",
+   "value": "最大有效KF攻击速度",
+   "words": [
+    "KF"
+   ]
+  },
+  {
+   "file": "DisplayStats.lua",
+   "key": "Hit DPS",
+   "value": "击中DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "DisplayStats.lua",
+   "key": "PvP Hit DPS",
+   "value": "PvP 击中每秒伤害",
+   "words": [
+    "PvP"
+   ]
+  },
+  {
+   "file": "DisplayStats.lua",
+   "key": "DoT DPS",
+   "value": "持续伤 DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "DisplayStats.lua",
+   "key": "Bleed DPS",
+   "value": "流血 DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "DisplayStats.lua",
+   "key": "Ignite DPS",
+   "value": "点燃 DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "DisplayStats.lua",
+   "key": "Total DPS inc. Ignite",
+   "value": "总+点燃 DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "DisplayStats.lua",
+   "key": "Total DPS inc. Poison",
+   "value": "总+中毒 DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "DisplayStats.lua",
+   "key": "Decay DPS",
+   "value": "腐蚀 DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "DisplayStats.lua",
+   "key": "Combined DPS",
+   "value": "结合DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "DisplayStats.lua",
+   "key": "PvP Hit Taken",
+   "value": "PvP 承受击中",
+   "words": [
+    "PvP"
+   ]
+  },
+  {
+   "file": "DisplayStats.lua",
+   "key": "%Inc ES from Tree",
+   "value": "ES 加成(天赋)",
+   "words": [
+    "ES"
+   ]
+  },
+  {
+   "file": "DisplayStats.lua",
+   "key": "ES Leech/On Hit Rate",
+   "value": "ES 偷取(击中速率)",
+   "words": [
+    "ES"
+   ]
+  },
+  {
+   "file": "DisplayStats.lua",
+   "key": "ES Leech/Gain per Hit",
+   "value": "ES 偷取(击中获得)",
+   "words": [
+    "ES"
+   ]
+  },
+  {
+   "file": "DisplayStats.lua",
+   "key": "Full DPS",
+   "value": "最终总和DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "DisplayStats.lua",
+   "key": "Poison DPS",
+   "value": "中毒 DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "StatDescriptions.lua",
+   "key": "DNT Deals {0}% less Damage per active wall",
+   "value": "DNT造成的伤害每激活的墙壁降低{0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptions.lua",
+   "key": "DNT Deals {0}% more Damage per active wall",
+   "value": "DNT使伤害每激活的墙壁额外提高{0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptions.lua",
+   "key": "DNT Fire Damage per second deals {0}% of Ignite's Damage per second",
+   "value": "DNT 火焰伤害每秒造成 {0}% 的点燃的伤害每秒",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptions.lua",
+   "key": "DNT Ignites from Stunning Melee Hits count as coming from a Critical Strike",
+   "value": "DNT 由眩晕近战击中造成的点燃视为来自暴击的点燃",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptions.lua",
+   "key": "DNT Ignites from Stunning Melee Hits deal {0}% less Damage per 200ms of Stun duration",
+   "value": "伤害每 200ms 的眩晕持续时间降低DNT 点燃从眩晕近战击中造成 {0}%",
+   "words": [
+    "DNT",
+    "ms"
+   ]
+  },
+  {
+   "file": "StatDescriptions.lua",
+   "key": "DNT Ignites from Stunning Melee Hits deal {0}% more Damage per 200ms of Stun duration",
+   "value": "伤害每 200ms 的眩晕持续时间额外提高DNT 点燃从眩晕近战击中造成 {0}%",
+   "words": [
+    "DNT",
+    "ms"
+   ]
+  },
+  {
+   "file": "StatDescriptions.lua",
+   "key": "DNT Ignites from Stunning Melee Hits have {0}% increased Duration",
+   "value": "DNT 点燃从眩晕近战击中的持续时间提高{0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptions.lua",
+   "key": "DNT Ignites from Stunning Melee Hits have {0}% reduced Duration",
+   "value": "DNT 点燃从眩晕近战击中的持续时间降低{0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptions.lua",
+   "key": "DNT {0:+d} Projectile per Ring of Light past the first",
+   "value": "DNT {0:+d} 投射物每戒指的光芒过去第一个",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptions.lua",
+   "key": "DNT {0:+d} Projectiles per Ring of Light past the first",
+   "value": "DNT {0:+d} 投射物每戒指的光芒过去第一个",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "Contains the Immortalised Grandmasters\nPvP damage scaling in effect",
+   "value": "包含永生化的元帅\nPvP伤害调整",
+   "words": [
+    "PvP"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT +{0}% Chance to Block Spell Damage per Minion",
+   "value": "格挡法术伤害每召唤物的几率为DNT +{0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT +{0}% to All Resistances per Minion",
+   "value": "DNT +{0}% 到所有抗性每召唤物",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT +{0}% to Critical Strike Multiplier with Unarmed Attack",
+   "value": "DNT +{0}% 到暴击伤害加成使用空手攻击",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT +{0}% to Global Defenses per Minion",
+   "value": "DNT 每个召唤生物使全局防御提高 {0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT -{0}% to All Resistances per Minion",
+   "value": "DNT -{0}% 到所有抗性每召唤物",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT -{0}% to Global Defenses per Minion",
+   "value": "DNT 每个召唤生物使全局防御降低 {0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Adds {0} maximum Lightning Damage\nLose one maximum Lightning Damage per level",
+   "value": "DNT 增加 {0} 最大闪电伤害\n失去一个最大闪电伤害每等级",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Area contains {0} additional Common Chest Marker",
+   "value": "DNT 区域额外含有 {0} 个普通宝箱印记",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Area contains {0} additional Common Chest Markers",
+   "value": "DNT 区域额外含有 {0} 个普通宝箱印记",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Area contains {0} additional Epic Chest Marker",
+   "value": "DNT 区域额外含有 {0} 个史诗宝箱印记",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Area contains {0} additional Epic Chest Markers",
+   "value": "DNT 区域额外含有 {0} 个史诗宝箱印记",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Area contains {0} additional Uncommon Chest Marker",
+   "value": "DNT 区域额外含有 {0} 个非普通宝箱印记",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Area contains {0} additional Uncommon Chest Markers",
+   "value": "DNT 区域额外含有 {0} 个非普通宝箱印记",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Areas contain additional Betrayal Targets\nBetrayal Targets ambush players",
+   "value": "DNT 区域中含有额外的背叛目标\n背叛目标会伏击玩家",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Areas contain additional Essences\nEssences contain multiple Rare Monsters with Essences",
+   "value": "DNT 区域含有额外精华\n精华包含多种带精华的稀有怪物",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Areas contain additional Rogue Exiles\nRogues Exiles are equipped Unique Items\nRogue Exiles drop their equipped Unique Items",
+   "value": "DNT 区域含有额外盗贼流亡者\n盗贼流亡者为已装备传奇物品\n盗贼流亡者掉落它们的已装备传奇物品",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Areas contain additional packs of Beasts instead of other Monsters",
+   "value": "DNT 区域额外含有野兽怪物群，而非其他怪物",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Attacks with this Weapon gain 1% of Physical Damage as Extra Fire per {0}% life reserved",
+   "value": "DNT 攻击使用此武器获得 1% 的物理伤害作为额外火焰每 {0}% 生命已保留的",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Auras from your Allies have {0}% increased Effect on you",
+   "value": "DNT 光环从你的盟友的效果在你提高{0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Auras from your Allies have {0}% reduced Effect on you",
+   "value": "DNT 光环从你的盟友的效果在你降低{0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Bow Attacks Sacrifice {0}% of your Life to fire an additional Arrow for every 100 Life Sacrificed",
+   "value": "DNT 弓攻击牺牲 {0}% 的你的生命到火焰一个额外箭矢每 100 生命牺牲的",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Dropped items have {0}% chance to be Fractured",
+   "value": "被破裂的的几率为DNT 掉落的物品拥有 {0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Energy Shield Recharge instead applies to Mana",
+   "value": "DNT 能量护盾充能代替施加到魔力",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Every 4 seconds, Remove Elemental Ailments from you",
+   "value": "DNT 每 4 秒, 移除元素异常状态从你",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Every 4 seconds, remove all Curses",
+   "value": "DNT 每 4 秒, 移除所有诅咒",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Every 6 seconds:\n{0:+d}% Chance to Block Attack Damage for 3 seconds\n{0:+d}% Chance to Block Spell Damage for 3 seconds",
+   "value": "DNT 每 6 秒:\n格挡攻击伤害持续 3 秒的几率为{0:+d}%\n格挡法术伤害持续 3 秒的几率为{0:+d}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT For each nearby Ally you and nearby Allies deal {0}% less Damage per nearby Ally, up to 15%",
+   "value": "伤害每附近盟友, 最多 15%降低DNT 每附近盟友你与附近盟友造成 {0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT For each nearby Ally you and nearby Allies deal {0}% more Damage, up to 15%",
+   "value": "伤害, 最多 15%额外提高DNT 每附近盟友你与附近盟友造成 {0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Grants Level {0} Oozing Aura Skill",
+   "value": "DNT 赋予 {0} 级渗溢光环技能",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Grants Level {0} Summon Squid Skill",
+   "value": "DNT 赋予 {0} 级召唤乌贼技能",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Grants Level {0} Unleash Power",
+   "value": "DNT 赋予 {0} 级释放力量",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Hits with this Weapon deal Triple Damage if you have spent at least {0} seconds on a single attack recently",
+   "value": "如果你拥有消耗至少 {0} 秒在一个单个攻击最近，DNT 击中使用此武器造成三倍伤害",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Impaled Enemies Cannot be Impaled",
+   "value": "DNT 穿刺的敌人无法被穿刺的",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Impales you inflict have {0}% increased Effect per Impale on you",
+   "value": "DNT 穿刺你施加的效果每穿刺在你提高{0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Impales you inflict have {0}% reduced Effect per Impale on you",
+   "value": "DNT 穿刺你施加的效果每穿刺在你降低{0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Inflict Fire Exposure on Nearby Enemies when you reach Maximum Rage",
+   "value": "当你达到最大怒火时，DNT 施加火焰暴露在附近敌人",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Link Skills Cost Life instead of Mana",
+   "value": "DNT 连接技能消耗生命代替的魔力",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Minions are Aggressive if you've Blocked Recently",
+   "value": "DNT 若你近期进行过格挡，召唤生物会变得主动",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Monsters spawn Volatile Cores on death",
+   "value": "DNT 怪物死亡时生成不稳定核心",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Nearby Allies have Onslaught",
+   "value": "DNT 附近盟友拥有猛攻",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Nearby Non-Player Allies are Shocked, taking {0}% increased damage\nGain a Power, Frenzy and Endurance Charge when a nearby Non-Player Ally dies",
+   "value": "DNT 附近的非玩家友方会被感电，受到的伤害提高 {0}%\n当附近的非玩家友方死亡时，获得一个暴击球、一个狂热球和一个耐力球",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Players can be touched by Tormented Spirits",
+   "value": "DNT 玩家可以被罪魂触碰",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Projectiles from your Spells have infinite speed",
+   "value": "DNT 你的法术投射物拥有无限速度",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Projectiles you create move at your speed",
+   "value": "DNT 投射物你产生移动在你的速度",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Sirus' Meteors rain down in Area",
+   "value": "DNT 希鲁斯的陨石在区域内降落",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Socketed Gems are Supported by Level {0} Rings of Light",
+   "value": "DNT 插槽宝石为辅助通过等级 {0} 戒指的光芒",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Triggers Level {0} Violent Path when Equipped",
+   "value": "DNT 装备时触发等级 {0} 狂暴之路",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Unarmed Attacks deal {0} to {1} added Chaos Damage for each Poison on the target, up to 100",
+   "value": "DNT 空手攻击造成 {0} 到 {1} 附加的混沌伤害每中毒在目标, 最多 100",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Unarmed Non-Vaal Strike Skills target {0} additional nearby Enemies",
+   "value": "DNT 空手非-瓦尔打击技能目标 {0} 额外附近敌人",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Unarmed Non-Vaal Strike Skills target {0} additional nearby Enemy",
+   "value": "DNT 空手非-瓦尔打击技能目标 {0} 额外附近敌人",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT You have Feeding Frenzy if you've Blocked Recently",
+   "value": "如果你已被格挡最近，DNT 你拥有喂养狂怒",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT You have Onslaught during Effect of any Life Flask",
+   "value": "DNT 你拥有猛攻期间效果的任何生命药剂",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Your Guard Skill Buffs take Damage for Linked Targets as well as you",
+   "value": "DNT 你的守护技能增益在为你的链接目标承受伤害的同时，也会为你承受伤害",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Your Minions cannot cast Spells",
+   "value": "DNT 你的召唤物无法施放法术",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Your Minions cannot use Attacks",
+   "value": "DNT 你的召唤物无法使用攻击",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Your Minions have {0}% increased Cooldown Recovery Rate with Attacks",
+   "value": "DNT 你的召唤物的冷却回复速度使用攻击提高{0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Your Minions have {0}% increased Cooldown Recovery Rate with Spells",
+   "value": "DNT 你的召唤物的冷却回复速度使用法术提高{0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Your Minions have {0}% reduced Cooldown Recovery Rate with Attacks",
+   "value": "DNT 你的召唤物的冷却回复速度使用攻击降低{0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT Your Minions have {0}% reduced Cooldown Recovery Rate with Spells",
+   "value": "DNT 你的召唤物的冷却回复速度使用法术降低{0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT {0:+d} to all Attributes for each Keystone affecting you",
+   "value": "DNT {0:+d} 到全属性每基石影响你",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT {0}% increased Area of Effect per 10 Rage",
+   "value": "范围效果每 10 怒火提高DNT {0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT {0}% increased Attribute Requirements of equipped Armour",
+   "value": "属性需求的已装备护甲提高DNT {0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT {0}% increased Attribute Requirements of equipped Weapons",
+   "value": "属性需求的已装备武器提高DNT {0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT {0}% increased Chance to Block Attack and Spell Damage for every 100 Life Spent Recently",
+   "value": "几率到格挡攻击与法术伤害每 100 生命消耗最近提高DNT {0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT {0}% increased Explicit Modifier Magnitudes per socketed Abyss Jewel",
+   "value": "词缀幅度每插槽深渊珠宝提高DNT {0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT {0}% reduced Attribute Requirements of equipped Armour",
+   "value": "属性需求的已装备护甲降低DNT {0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT {0}% reduced Attribute Requirements of equipped Weapons",
+   "value": "属性需求的已装备武器降低DNT {0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "DNT {0}% reduced Chance to Block Attack and Spell Damage for every 100 Life Spent Recently",
+   "value": "几率到格挡攻击与法术伤害每 100 生命消耗最近降低DNT {0}%",
+   "words": [
+    "DNT"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "Gain Adrenaline when Stunned, for {0} seconds per 100ms of Stun Duration",
+   "value": "当眩晕, 持续 {0} 秒每 100ms 的眩晕持续时间时，获得肾上腺素",
+   "words": [
+    "ms"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "Grants a random Duelist Ascendancy Notable",
+   "value": "授予一个随机 Duelist 升华核心",
+   "words": [
+    "Duelist"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "Grants a random Marauder Ascendancy Notable",
+   "value": "授予一个随机 Marauder 升华核心",
+   "words": [
+    "Marauder"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "Grants a random Ranger Ascendancy Notable",
+   "value": "授予一个随机 Ranger 升华核心",
+   "words": [
+    "Ranger"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "Grants a random Scion Ascendancy Notable",
+   "value": "授予一个随机 Scion 升华核心",
+   "words": [
+    "Scion"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "Grants a random Shadow Ascendancy Notable",
+   "value": "授予一个随机 Shadow 升华核心",
+   "words": [
+    "Shadow"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "Grants a random Templar Ascendancy Notable",
+   "value": "授予一个随机 Templar 升华核心",
+   "words": [
+    "Templar"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "Grants a random Witch Ascendancy Notable",
+   "value": "授予一个随机 Witch 升华核心",
+   "words": [
+    "Witch"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "Items cannot be sold to or purchased from NPCs",
+   "value": "不能在NPC处买卖物品",
+   "words": [
+    "NPC"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "While your Passive Skill Tree connects to a class' starting location, you gain:\nMarauder: Melee Skills have {0}% increased Area of Effect\nDuelist: {1}% of Attack Damage Leeched as Life\nRanger: {2}% increased Movement Speed\nShadow: {3:+d}% to Critical Strike Chance\nWitch: {4}% of Mana Regenerated per second\nTemplar: Damage Penetrates {5}% Elemental Resistances\nScion: {6:+d} to All Attributes",
+   "value": "你在天赋树上连接到一个职业的出发位置时，你获得：\n野蛮人：近战技能效果区域扩大 {0}%\nDuelist: {1}% 的攻击伤害偷取作为生命\n移动速度提高Ranger: {2}%\nShadow: {3:+d}% 到暴击率\nWitch: {4}% 的魔力回复的每秒\nTemplar: 伤害穿透 {5}% 元素抗性\nScion: {6:+d} 到全属性",
+   "words": [
+    "Duelist",
+    "Ranger",
+    "Scion",
+    "Shadow",
+    "Templar",
+    "Witch"
+   ]
+  },
+  {
+   "file": "StatDescriptionsMain.lua",
+   "key": "While your Passive Skill Tree connects to a class' starting location, you gain:\nMarauder: {0}% of Life Regenerated per second\nDuelist: {1:+d} metres to Melee Strike Range\nRanger: {2}% increased Flask Charges gained\nShadow: {3}% increased Attack and Cast Speed\nWitch: {4}% increased Skill Effect Duration\nTemplar: {5:+d}% Chance to Block Attack and Spell Damage\nScion: {6}% increased Damage",
+   "value": "你在天赋树上连接到一个职业的出发位置时，你获得：\n野蛮人：每秒生命再生 {0}%\nDuelist: {1:+d} 米到近战打击范围\n药剂充能获得提高Ranger: {2}%\n攻击与施法速度提高Shadow: {3}%\n技能效果持续时间提高Witch: {4}%\n格挡攻击与法术伤害的几率为Templar: {5:+d}%\n伤害提高Scion: {6}%",
+   "words": [
+    "Duelist",
+    "Ranger",
+    "Scion",
+    "Shadow",
+    "Templar",
+    "Witch"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Manage trees... (ctrl-m)",
+   "value": "管理天赋树...（ctrl-m）",
+   "words": [
+    "ctrl-m"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Sort gems by DPS:",
+   "value": "技能宝石排序(DPS):",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Include in Full DPS:",
+   "value": "计入最终总和DPS:",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Unnamed build",
+   "value": "未命名BD",
+   "words": [
+    "BD"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Current build:  Unnamed build",
+   "value": "当前BD：未命名BD",
+   "words": [
+    "BD"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "^7Generate a code to share this build with other Path of Building users:",
+   "value": "^7生成一段代码，用于与其他PoB用户分享此BD：",
+   "words": [
+    "BD",
+    "PoB"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "^7Note: if the account name contains non-ASCII characters it must be pasted into the textbox, not typed manually.",
+   "value": "^7注意：如果账号名包含非ASCII字符，必须粘贴到文本框，而不能手动输入。",
+   "words": [
+    "ASCII"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "^7To import a build, enter URL or code here:",
+   "value": "^7要导入BD，请在此输入URL或代码：",
+   "words": [
+    "BD",
+    "URL"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Maxroll",
+   "value": "Maxroll",
+   "words": [
+    "Maxroll"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "^7You can use Ctrl +/- (or Ctrl+Scroll) to zoom in and out and Ctrl+0 to reset. This field also supports different colors.  Using the caret symbol (^) followed by a Hex code or a number (0-9) will set the color. Below are some common color codes PoB uses:\\t",
+   "value": "^7你可以使用 Ctrl +/-（或 Ctrl+滚轮）缩放，Ctrl+0 重置。此字段也支持不同颜色。使用插入符号 (^) 后跟十六进制代码或数字 (0-9) 即可设置颜色。以下是 PoB 使用的一些常见颜色代码：\\t",
+   "words": [
+    "Ctrl",
+    "PoB"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Sort by Full DPS",
+   "value": "按总DPS排序",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Minion Full DPS",
+   "value": "召唤物总DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Sort by Minion Full DPS",
+   "value": "按召唤物总DPS排序",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Sort by Combined DPS",
+   "value": "按综合DPS排序",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Minion Combined DPS",
+   "value": "召唤物综合DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Sort by Minion Combined DPS",
+   "value": "按召唤物综合DPS排序",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Sort by Hit DPS",
+   "value": "按击中DPS排序",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Minion Hit DPS",
+   "value": "召唤物击中DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Sort by Minion Hit DPS",
+   "value": "按召唤物击中DPS排序",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Sort by Impale + Hit DPS",
+   "value": "按穿刺+击中DPS排序",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Impale + Hit DPS",
+   "value": "含穿刺伤总DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Minion Impale + Hit DPS",
+   "value": "召唤物穿刺+击中DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Sort by Minion Impale + Hit DPS",
+   "value": "按召唤物穿刺+击中DPS排序",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Sort by DoT DPS",
+   "value": "按持续伤害DPS排序",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Minion DoT DPS",
+   "value": "召唤物持续伤害DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Sort by Minion DoT DPS",
+   "value": "按召唤物持续伤害DPS排序",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Sort by Bleed DPS",
+   "value": "按流血DPS排序",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Minion Bleed DPS",
+   "value": "召唤物流血DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Sort by Minion Bleed DPS",
+   "value": "按召唤物流血DPS排序",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Sort by Ignite DPS",
+   "value": "按点燃DPS排序",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Minion Ignite DPS",
+   "value": "召唤物点燃DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Sort by Minion Ignite DPS",
+   "value": "按召唤物点燃DPS排序",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Sort by Poison DPS",
+   "value": "按中毒DPS排序",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Minion Poison DPS",
+   "value": "召唤物中毒DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Sort by Minion Poison DPS",
+   "value": "按召唤物中毒DPS排序",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "^7Hit DPS:",
+   "value": "^7击中DPS：",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Bleed DPS:",
+   "value": "流血 DPS:",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Bleed DPS^7:",
+   "value": "流血DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "CWDT Threshold:",
+   "value": "CWDT阈值:",
+   "words": [
+    "CWDT"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "DPS Multiplier:",
+   "value": "DPS加成:",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "DPS Multiplier^7:",
+   "value": "DPS加成",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Decay DPS:",
+   "value": "腐蚀 DPS:",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Decay DPS^7:",
+   "value": "凋零DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Dots and Build Degens^7:",
+   "value": "持续伤害与BD减益",
+   "words": [
+    "BD"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "ES % per second:",
+   "value": "ES每秒百分比消耗:",
+   "words": [
+    "ES"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "ES Gain Rate:",
+   "value": "ES击回速率:",
+   "words": [
+    "ES"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "ES Gain on Kill:",
+   "value": "击杀ES回复:",
+   "words": [
+    "ES"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "ES Gain per Hit:",
+   "value": "ES击回(每次击中):",
+   "words": [
+    "ES"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "ES Leech Cap:",
+   "value": "ES偷取极限:",
+   "words": [
+    "ES"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "ES Leech Rate:",
+   "value": "ES偷取速率:",
+   "words": [
+    "ES"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "ES Leech per Hit:",
+   "value": "ES偷取(每次击中):",
+   "words": [
+    "ES"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "ES on Block:",
+   "value": "格挡时回复ES:",
+   "words": [
+    "ES"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "ES on Spell Block:",
+   "value": "格挡法术时回复ES:",
+   "words": [
+    "ES"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "ES on Suppression:",
+   "value": "压制时ES回复:",
+   "words": [
+    "ES"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "ES per second:",
+   "value": "ES每秒消耗:",
+   "words": [
+    "ES"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Effective DPS Mod:",
+   "value": "有效DPS修正:",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Effective DPS Mod^7:",
+   "value": "有效DPS修正",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Enemy ES Recovery:",
+   "value": "敌人ES回复:",
+   "words": [
+    "ES"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Enemy PvP Multiplier:",
+   "value": "敌人PVP加成:",
+   "words": [
+    "PVP"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Enemy PvP Multiplier^7:",
+   "value": "敌人PvP加成",
+   "words": [
+    "PvP"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Ignite DPS:",
+   "value": "点燃 DPS:",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Ignite DPS^7:",
+   "value": "点燃DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Impale DPS:",
+   "value": "穿刺 DPS:",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Impale DPS^7:",
+   "value": "穿刺DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Increased Energy Shield Regeneration Rate:",
+   "value": "ES再生速率提高:",
+   "words": [
+    "ES"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "MH Eff. DPS Mod:",
+   "value": "有效DPS修正(主):",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "MH Eff. DPS Mod^7:",
+   "value": "主手有效DPS修正",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "MH PvP Average Hit:",
+   "value": "平均PVP击中伤(主):",
+   "words": [
+    "PVP"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "MH PvP Average Hit^7:",
+   "value": "主手PvP平均击中",
+   "words": [
+    "PvP"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "More Energy Shield Regeneration Rate:",
+   "value": "ES再生速率总增:",
+   "words": [
+    "ES"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "OH Eff. DPS Mod:",
+   "value": "有效DPS修正(副):",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "OH Eff. DPS Mod^7:",
+   "value": "副手有效DPS修正",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "OH PvP Average Hit:",
+   "value": "平均PVP击中伤(副):",
+   "words": [
+    "PVP"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "OH PvP Average Hit^7:",
+   "value": "副手PvP平均击中",
+   "words": [
+    "PvP"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Poison DPS:",
+   "value": "中毒 DPS:",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Poison DPS^7:",
+   "value": "中毒DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "PvP Average Dmg:",
+   "value": "PVP平均伤害:",
+   "words": [
+    "PVP"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "PvP Average Dmg^7:",
+   "value": "PvP平均伤害",
+   "words": [
+    "PvP"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "PvP Hit taken:",
+   "value": "承受PVP击中伤害:",
+   "words": [
+    "PVP"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "PvP Hit taken^7:",
+   "value": "PvP承受命中",
+   "words": [
+    "PvP"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "PvP Multiplier:",
+   "value": "PVP加成:",
+   "words": [
+    "PVP"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "PvP Multiplier^7:",
+   "value": "PvP加成",
+   "words": [
+    "PvP"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Skill DPS:",
+   "value": "技能 DPS:",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Skill DPS^7:",
+   "value": "技能DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Skill DoT DPS:",
+   "value": "技能持续伤害DPS:",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Skill DoT DPS^7:",
+   "value": "技能持续伤害DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Skill PvP Average Hit:",
+   "value": "技能PVP平均击中伤:",
+   "words": [
+    "PVP"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Skill PvP Average Hit^7:",
+   "value": "技能PvP平均击中",
+   "words": [
+    "PvP"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Skill PvP DPS:",
+   "value": "技能PVP DPS:",
+   "words": [
+    "DPS",
+    "PVP"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Skill PvP DPS^7:",
+   "value": "技能PvP DPS",
+   "words": [
+    "DPS",
+    "PvP"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Total Poison DPS:",
+   "value": "总中毒DPS:",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Total Poison DPS^7:",
+   "value": "总中毒DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Tvalue Override (ms):",
+   "value": "Tvalue覆盖(毫秒):",
+   "words": [
+    "Tvalue"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Effective DPS:",
+   "value": "有效DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Combined DPS:",
+   "value": "结合 DPS:",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "DoT DPS:",
+   "value": "持续伤 DPS:",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Full DPS:",
+   "value": "最终总和DPS:",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Hit DPS:",
+   "value": "击中 DPS:",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "(FullDPS)",
+   "value": "（计入总DPS）",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "TabExtras.lua",
+   "key": "Not supported in PoB yet",
+   "value": "PoB 尚不支持",
+   "words": [
+    "PoB"
+   ]
+  },
+  {
+   "file": "Tabs.lua",
+   "key": "Effective DPS",
+   "value": "有效DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "Tabs.lua",
+   "key": "Full DPS",
+   "value": "最终总和DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "Tabs.lua",
+   "key": "Combined DPS",
+   "value": "结合DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "Tabs.lua",
+   "key": "Hit DPS",
+   "value": "击中DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "Tabs.lua",
+   "key": "DoT DPS",
+   "value": "持续伤 DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "Tabs.lua",
+   "key": "Bleed DPS",
+   "value": "流血 DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "Tabs.lua",
+   "key": "Ignite DPS",
+   "value": "点燃 DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "Tabs.lua",
+   "key": "Poison DPS",
+   "value": "中毒 DPS",
+   "words": [
+    "DPS"
+   ]
+  },
+  {
+   "file": "Tabs.lua",
+   "key": "Show all skills, not just those used by this build.",
+   "value": "显示所有技能,而不是只显示当前 BD 的技能.",
+   "words": [
+    "BD"
+   ]
+  },
+  {
+   "file": "Tabs.lua",
+   "key": "JSON is valid",
+   "value": "JSON有效",
+   "words": [
+    "JSON"
+   ]
+  },
+  {
+   "file": "Tabs.lua",
+   "key": "Invalid JSON format (character missing)",
+   "value": "无效JSON格式（缺少角色）",
+   "words": [
+    "JSON"
+   ]
+  },
+  {
+   "file": "Tabs.lua",
+   "key": "Invalid JSON format (decode error)",
+   "value": "无效JSON格式（解码错误）",
+   "words": [
+    "JSON"
+   ]
+  },
+  {
+   "file": "Tabs.lua",
+   "key": "Invalid JSON format (equipment or passives missing)",
+   "value": "无效JSON格式（缺少装备或天赋）",
+   "words": [
+    "JSON"
+   ]
+  },
+  {
+   "file": "Tabs.lua",
+   "key": "Your Build",
+   "value": "你的BD",
+   "words": [
+    "BD"
+   ]
+  },
+  {
+   "file": "Tabs.lua",
+   "key": "Copy Config from Compare Build",
+   "value": "从对比BD复制配置",
+   "words": [
+    "BD"
+   ]
+  },
+  {
+   "file": "Tabs.lua",
+   "key": "Invalid build code",
+   "value": "无效BD代码",
+   "words": [
+    "BD"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1230 @@
+{
+  "source": "https://poedb.tw/cn/Gem",
+  "gems": 824,
+  "nameEntries": 824,
+  "nameDiff": 146,
+  "tagStringEntries": 487,
+  "tagEntries": 46,
+  "missingTags": {},
+  "nameDiffDetails": [
+    {
+      "name": "Vaal Fireball",
+      "old": "瓦尔.火球",
+      "new": "瓦尔：火球"
+    },
+    {
+      "name": "Vaal Ice Nova",
+      "old": "瓦尔.冰霜新星",
+      "new": "瓦尔：冰霜新星"
+    },
+    {
+      "name": "Vaal Ground Slam",
+      "old": "瓦尔.裂地之击",
+      "new": "瓦尔：裂地之击"
+    },
+    {
+      "name": "Vaal Double Strike",
+      "old": "瓦尔.双重打击",
+      "new": "瓦尔：双重打击"
+    },
+    {
+      "name": "Vaal Immortal Call",
+      "old": "瓦尔.不朽怒嚎",
+      "new": "瓦尔：不朽怒嚎"
+    },
+    {
+      "name": "Vaal Detonate Dead",
+      "old": "瓦尔.爆灵术",
+      "new": "瓦尔：爆灵术"
+    },
+    {
+      "name": "Added Fire Damage",
+      "old": "附加火焰伤害(辅)",
+      "new": "附加火焰伤害（辅）"
+    },
+    {
+      "name": "Greater Multiple Projectiles",
+      "old": "高阶多重投射(辅)",
+      "new": "高阶多重投射（辅）"
+    },
+    {
+      "name": "Additional Accuracy",
+      "old": "额外命中(辅)",
+      "new": "额外命中（辅）"
+    },
+    {
+      "name": "Vaal Cold Snap",
+      "old": "瓦尔.霜暴",
+      "new": "瓦尔：霜暴"
+    },
+    {
+      "name": "Vaal Righteous Fire",
+      "old": "瓦尔.正义之火",
+      "new": "瓦尔：正义之火"
+    },
+    {
+      "name": "Vaal Breach",
+      "old": "瓦尔.裂隙",
+      "new": "瓦尔：裂隙"
+    },
+    {
+      "name": "Increased Critical Strikes",
+      "old": "提高暴击（辅）",
+      "new": "提高暴击几率（辅）"
+    },
+    {
+      "name": "Increased Critical Damage",
+      "old": "提高暴击伤害(辅)",
+      "new": "提高暴击伤害（辅）"
+    },
+    {
+      "name": "Life Leech",
+      "old": "生命偷取(辅)",
+      "new": "生命偷取（辅）"
+    },
+    {
+      "name": "Mana Leech",
+      "old": "魔力偷取(辅)",
+      "new": "魔力偷取（辅）"
+    },
+    {
+      "name": "Added Chaos Damage",
+      "old": "附加混沌伤害(辅)",
+      "new": "附加混沌伤害（辅）"
+    },
+    {
+      "name": "Vaal Spark",
+      "old": "瓦尔.电球",
+      "new": "瓦尔：电球"
+    },
+    {
+      "name": "Pierce",
+      "old": "穿透(辅)",
+      "new": "穿透（辅）"
+    },
+    {
+      "name": "Trap",
+      "old": "陷阱",
+      "new": "陷阱（辅）"
+    },
+    {
+      "name": "Vaal Glacial Hammer",
+      "old": "瓦尔.冰霜之锤",
+      "new": "瓦尔：冰霜之锤"
+    },
+    {
+      "name": "Melee Physical Damage",
+      "old": "近战物理伤害(辅)",
+      "new": "近战物理伤害（辅）"
+    },
+    {
+      "name": "Item Quantity",
+      "old": "物品数量增幅(辅)",
+      "new": "物品数量增幅（辅）"
+    },
+    {
+      "name": "Item Rarity",
+      "old": "物品稀有度增幅(辅)",
+      "new": "物品稀有度增幅（辅）"
+    },
+    {
+      "name": "Assassin's Mark",
+      "old": "暗影印记",
+      "new": "刺客印记"
+    },
+    {
+      "name": "Vaal Lightning Warp",
+      "old": "瓦尔.闪电传送",
+      "new": "瓦尔：闪电传送"
+    },
+    {
+      "name": "Vaal Summon Skeletons",
+      "old": "瓦尔.召唤魔侍",
+      "new": "瓦尔：召唤魔侍"
+    },
+    {
+      "name": "Vaal Rain of Arrows",
+      "old": "瓦尔.箭雨",
+      "new": "瓦尔：箭雨"
+    },
+    {
+      "name": "Minion Damage",
+      "old": "召唤生物伤害(辅)",
+      "new": "召唤生物伤害（辅）"
+    },
+    {
+      "name": "Cold to Fire",
+      "old": "寒冰转烈焰(辅)",
+      "new": "寒冰转烈焰（辅）"
+    },
+    {
+      "name": "Combustion",
+      "old": "几率点燃(辅)",
+      "new": "几率点燃（辅）"
+    },
+    {
+      "name": "Minion Speed",
+      "old": "召唤生物速度(辅)",
+      "new": "召唤生物速度（辅）"
+    },
+    {
+      "name": "Minion Life",
+      "old": "召唤生物生命(辅)",
+      "new": "召唤生物生命（辅）"
+    },
+    {
+      "name": "Elemental Damage with Attacks",
+      "old": "武器元素伤害(辅)",
+      "new": "武器元素伤害（辅）"
+    },
+    {
+      "name": "Life Gain on Hit",
+      "old": "击中生命回复(辅)",
+      "new": "击中生命回复（辅）"
+    },
+    {
+      "name": "Vaal Lightning Strike",
+      "old": "瓦尔.闪电打击",
+      "new": "瓦尔：闪电打击"
+    },
+    {
+      "name": "Vaal Molten Shell",
+      "old": "瓦尔.熔岩护盾",
+      "new": "瓦尔：熔岩护盾"
+    },
+    {
+      "name": "Vaal Power Siphon",
+      "old": "瓦尔.力量抽取",
+      "new": "瓦尔：力量抽取"
+    },
+    {
+      "name": "Vaal Haste",
+      "old": "瓦尔.迅捷",
+      "new": "瓦尔：迅捷"
+    },
+    {
+      "name": "Vaal Discipline",
+      "old": "瓦尔.纪律",
+      "new": "瓦尔：纪律"
+    },
+    {
+      "name": "Vaal Grace",
+      "old": "瓦尔.优雅",
+      "new": "瓦尔：优雅"
+    },
+    {
+      "name": "Determination",
+      "old": "瓦尔.坚定",
+      "new": "坚定"
+    },
+    {
+      "name": "Vaal Burning Arrow",
+      "old": "瓦尔.燃烧箭矢",
+      "new": "瓦尔：燃烧箭矢"
+    },
+    {
+      "name": "Elemental Proliferation",
+      "old": "元素扩散(辅)",
+      "new": "元素扩散（辅）"
+    },
+    {
+      "name": "Vaal Clarity",
+      "old": "瓦尔.清晰",
+      "new": "瓦尔：清晰"
+    },
+    {
+      "name": "Culling Strike",
+      "old": "终结(辅)",
+      "new": "终结（辅）"
+    },
+    {
+      "name": "Iron Grip",
+      "old": "钢铁之握(辅)",
+      "new": "钢铁之握（辅）"
+    },
+    {
+      "name": "Iron Will",
+      "old": "钢铁意志(辅)",
+      "new": "钢铁意志（辅）"
+    },
+    {
+      "name": "Spell Totem",
+      "old": "法术图腾",
+      "new": "法术图腾（辅）"
+    },
+    {
+      "name": "Chance to Flee",
+      "old": "几率逃跑(辅)",
+      "new": "几率逃跑（辅）"
+    },
+    {
+      "name": "Blind",
+      "old": "盲目（辅）",
+      "new": "致盲（辅）"
+    },
+    {
+      "name": "Vaal Arc",
+      "old": "瓦尔.电弧",
+      "new": "瓦尔：电弧"
+    },
+    {
+      "name": "Fire Penetration",
+      "old": "火焰穿透(辅)",
+      "new": "火焰穿透（辅）"
+    },
+    {
+      "name": "Cold Penetration",
+      "old": "冰霜穿透(辅)",
+      "new": "冰霜穿透（辅）"
+    },
+    {
+      "name": "Lightning Penetration",
+      "old": "闪电穿透(辅)",
+      "new": "闪电穿透（辅）"
+    },
+    {
+      "name": "Chain",
+      "old": "连锁(辅)",
+      "new": "连锁（辅）"
+    },
+    {
+      "name": "Fork",
+      "old": "分裂(辅)",
+      "new": "分裂（辅）"
+    },
+    {
+      "name": "Vaal Cyclone",
+      "old": "瓦尔.旋风斩",
+      "new": "瓦尔：旋风斩"
+    },
+    {
+      "name": "Spell Echo",
+      "old": "法术回响（辅）",
+      "new": "施法回响（辅）"
+    },
+    {
+      "name": "Power Charge On Critical",
+      "old": "暴击获得暴击球(辅)",
+      "new": "暴击获得暴击球（辅）"
+    },
+    {
+      "name": "Burning Damage",
+      "old": "增加燃烧伤害(辅)",
+      "new": "增加燃烧伤害（辅）"
+    },
+    {
+      "name": "Vaal Reave",
+      "old": "瓦尔.冲击波",
+      "new": "瓦尔：冲击波"
+    },
+    {
+      "name": "Cast On Critical Strike",
+      "old": "暴击时施放(辅)",
+      "new": "暴击时施放（辅）"
+    },
+    {
+      "name": "Cast on Melee Kill",
+      "old": "近战击败时施放",
+      "new": "近战击败时施放（辅）"
+    },
+    {
+      "name": "Multiple Traps",
+      "old": "多重陷阱(辅)",
+      "new": "多重陷阱（辅）"
+    },
+    {
+      "name": "Empower",
+      "old": "赋予(辅)",
+      "new": "赋予（辅）"
+    },
+    {
+      "name": "Vaal Lightning Trap",
+      "old": "瓦尔.闪电陷阱",
+      "new": "瓦尔：闪电陷阱"
+    },
+    {
+      "name": "Endurance Charge on Melee Stun",
+      "old": "近战击晕获得耐力球(辅)",
+      "new": "近战击晕获得耐力球（辅）"
+    },
+    {
+      "name": "Vaal Spectral Throw",
+      "old": "瓦尔.灵体投掷",
+      "new": "瓦尔：灵体投掷"
+    },
+    {
+      "name": "Slower Projectiles",
+      "old": "投射物减速(辅)",
+      "new": "投射物减速（辅）"
+    },
+    {
+      "name": "Less Duration",
+      "old": "缩短时间（辅）",
+      "new": "持续时间总降（辅）"
+    },
+    {
+      "name": "Cast on Death",
+      "old": "被击败时施放",
+      "new": "死亡时施放（辅）"
+    },
+    {
+      "name": "Cast when Damage Taken",
+      "old": "受伤时施放",
+      "new": "受伤时施放（辅）"
+    },
+    {
+      "name": "Cast when Stunned",
+      "old": "被晕眩时施放",
+      "new": "晕眩时施放（辅）"
+    },
+    {
+      "name": "Enhance",
+      "old": "增幅(辅)",
+      "new": "增幅（辅）"
+    },
+    {
+      "name": "Vaal Impurity of Fire",
+      "old": "瓦尔.不净之火",
+      "new": "瓦尔：不净之火"
+    },
+    {
+      "name": "Vaal Impurity of Ice",
+      "old": "瓦尔.不净之冰",
+      "new": "瓦尔：不净之冰"
+    },
+    {
+      "name": "Vaal Impurity of Lightning",
+      "old": "瓦尔.不净之雷",
+      "new": "瓦尔：不净之雷"
+    },
+    {
+      "name": "Vaal Storm Call",
+      "old": "瓦尔.风暴呼唤",
+      "new": "瓦尔：风暴呼唤"
+    },
+    {
+      "name": "Vaal Flameblast",
+      "old": "瓦尔.烈焰爆破",
+      "new": "瓦尔：烈焰爆破"
+    },
+    {
+      "name": "Vicious Projectiles",
+      "old": "邪恶投掷(辅)",
+      "new": "邪恶投掷（辅）"
+    },
+    {
+      "name": "Enlighten",
+      "old": "启蒙(辅)",
+      "new": "启蒙（辅）"
+    },
+    {
+      "name": "Block Chance Reduction",
+      "old": "减少格挡几率(辅)",
+      "new": "减少格挡几率（辅）"
+    },
+    {
+      "name": "Generosity",
+      "old": "和善",
+      "new": "和善（辅）"
+    },
+    {
+      "name": "Mirror Arrow",
+      "old": "镜像射击",
+      "new": "魅影射击"
+    },
+    {
+      "name": "Physical to Lightning",
+      "old": "物理转闪电(辅)",
+      "new": "物理转闪电（辅）"
+    },
+    {
+      "name": "Blasphemy",
+      "old": "诅咒光环",
+      "new": "诅咒光环（辅）"
+    },
+    {
+      "name": "Infernal Cry",
+      "old": "炽焰战吼",
+      "new": "炼狱战吼"
+    },
+    {
+      "name": "Ice Bite",
+      "old": "霜咬(辅)",
+      "new": "霜咬（辅）"
+    },
+    {
+      "name": "Hypothermia",
+      "old": "急冻",
+      "new": "急冻（辅）"
+    },
+    {
+      "name": "Innervate",
+      "old": "闪电支配(辅)",
+      "new": "闪电支配（辅）"
+    },
+    {
+      "name": "Trap and Mine Damage",
+      "old": "陷阱及地雷伤害(辅)",
+      "new": "陷阱及地雷伤害（辅）"
+    },
+    {
+      "name": "Vaal Blade Vortex",
+      "old": "瓦尔.飞刃风暴",
+      "new": "瓦尔：飞刃风暴"
+    },
+    {
+      "name": "Critical Strike Affliction",
+      "old": "毒化(辅)",
+      "new": "毒化（辅）"
+    },
+    {
+      "name": "Void Manipulation",
+      "old": "虚空操纵(辅)",
+      "new": "虚空操纵（辅）"
+    },
+    {
+      "name": "Controlled Destruction",
+      "old": "精准破坏(辅)",
+      "new": "精准破坏（辅）"
+    },
+    {
+      "name": "Swift Affliction",
+      "old": "极速腐化(辅)",
+      "new": "极速腐化（辅）"
+    },
+    {
+      "name": "Cluster Traps",
+      "old": "散弹陷阱(辅)",
+      "new": "散弹陷阱（辅）"
+    },
+    {
+      "name": "Elemental Focus",
+      "old": "元素集中(辅)",
+      "new": "元素集中（辅）"
+    },
+    {
+      "name": "Minefield",
+      "old": "地雷网(辅)",
+      "new": "地雷网（辅）"
+    },
+    {
+      "name": "Advanced Traps",
+      "old": "高级陷阱（辅）",
+      "new": "陷阱冷却（辅）"
+    },
+    {
+      "name": "Cast while Channelling",
+      "old": "吟唱时施放",
+      "new": "吟唱时施放（辅）"
+    },
+    {
+      "name": "Ignite Proliferation",
+      "old": "点燃扩散(辅)",
+      "new": "点燃扩散（辅）"
+    },
+    {
+      "name": "Chance to Bleed",
+      "old": "流血几率（辅）",
+      "new": "几率流血（辅）"
+    },
+    {
+      "name": "Chance to Poison",
+      "old": "低阶毒化(辅)",
+      "new": "低阶毒化（辅）"
+    },
+    {
+      "name": "Deadly Ailments",
+      "old": "致命异常状态(辅)",
+      "new": "致命异常状态（辅）"
+    },
+    {
+      "name": "Decay",
+      "old": "腐蚀(辅)",
+      "new": "腐蚀（辅）"
+    },
+    {
+      "name": "Efficacy",
+      "old": "效能(辅)",
+      "new": "效能（辅）"
+    },
+    {
+      "name": "Vile Toxins",
+      "old": "猛毒(辅)",
+      "new": "猛毒（辅）"
+    },
+    {
+      "name": "Immolate",
+      "old": "献祭(辅)",
+      "new": "献祭（辅）"
+    },
+    {
+      "name": "Unbound Ailments",
+      "old": "异常爆发(辅)",
+      "new": "异常爆发（辅）"
+    },
+    {
+      "name": "Brutality",
+      "old": "残暴(辅)",
+      "new": "残暴（辅）"
+    },
+    {
+      "name": "Ruthless",
+      "old": "无情(辅)",
+      "new": "无情（辅）"
+    },
+    {
+      "name": "Arcane Surge",
+      "old": "秘术增强(辅)",
+      "new": "秘术增强（辅）"
+    },
+    {
+      "name": "Infused Channelling",
+      "old": "灌能吟唱(辅)",
+      "new": "灌能吟唱（辅）"
+    },
+    {
+      "name": "Summon Phantasm",
+      "old": "召唤幻灵",
+      "new": "召唤幻影（辅）"
+    },
+    {
+      "name": "Mirage Archer",
+      "old": "幻影射手",
+      "new": "幻影射手（辅）"
+    },
+    {
+      "name": "Vaal Earthquake",
+      "old": "瓦尔.震地",
+      "new": "瓦尔：震地"
+    },
+    {
+      "name": "Vaal Blight",
+      "old": "瓦尔.枯萎",
+      "new": "瓦尔：枯萎"
+    },
+    {
+      "name": "Unleash",
+      "old": "释出",
+      "new": "释出（辅）"
+    },
+    {
+      "name": "Shockwave",
+      "old": "震波",
+      "new": "震波（辅）"
+    },
+    {
+      "name": "Impale",
+      "old": "贯穿",
+      "new": "穿刺（辅）"
+    },
+    {
+      "name": "Awakened Arrow Nova",
+      "old": "箭之新星（强辅）",
+      "new": "箭矢新星（强辅）"
+    },
+    {
+      "name": "Awakened Hextouch",
+      "old": "蛊咒【强辅】",
+      "new": "蛊咒（强辅）"
+    },
+    {
+      "name": "Archmage",
+      "old": "大法师",
+      "new": "大法师（辅）"
+    },
+    {
+      "name": "Crackling Lance",
+      "old": "电殛长枪",
+      "new": "霹雳长枪"
+    },
+    {
+      "name": "Trinity",
+      "old": "三位一体",
+      "new": "三位一体（辅）"
+    },
+    {
+      "name": "Reap",
+      "old": "赤炼收割",
+      "new": "绝命之镰"
+    },
+    {
+      "name": "Manabond",
+      "old": "缚魔电殛",
+      "new": "缚魔电场"
+    },
+    {
+      "name": "Cursed Ground",
+      "old": "诅咒之地辅助",
+      "new": "诅咒之地（辅）"
+    },
+    {
+      "name": "Hex Bloom",
+      "old": "魔蛊绽放辅助",
+      "new": "魔蛊绽放（辅）"
+    },
+    {
+      "name": "Vaal Reap",
+      "old": "瓦尔：赤炼收割",
+      "new": "瓦尔：绝命之镰"
+    },
+    {
+      "name": "Prismatic Burst",
+      "old": "棱光魔爆",
+      "new": "棱光魔爆（辅）"
+    },
+    {
+      "name": "Devour",
+      "old": "吞噬",
+      "new": "吞噬（辅）"
+    },
+    {
+      "name": "Sacrifice",
+      "old": "替代牺牲",
+      "new": "牺牲（辅）"
+    },
+    {
+      "name": "Greater Spell Cascade",
+      "old": "高阶多重施法范围（辅）",
+      "new": "高阶多重范围施法（辅）"
+    },
+    {
+      "name": "Foulgrasp",
+      "old": "邪秽之握",
+      "new": "邪秽之握（辅）"
+    },
+    {
+      "name": "Cull the Weak",
+      "old": "终结弱者",
+      "new": "弱肉强食（辅）"
+    },
+    {
+      "name": "Fissure",
+      "old": "裂地",
+      "new": "裂缝（辅）"
+    },
+    {
+      "name": "Annihilation",
+      "old": "湮灭",
+      "new": "抹灭（辅）"
+    },
+    {
+      "name": "Voidstorm",
+      "old": "虚空风暴",
+      "new": "虚空风暴（辅）"
+    },
+    {
+      "name": "Void Shockwave",
+      "old": "虚空震波",
+      "new": "虚空震波（辅）"
+    },
+    {
+      "name": "Coursing Current",
+      "old": "奔雷疾走",
+      "new": "冰电奔涌（辅）"
+    },
+    {
+      "name": "Windburst",
+      "old": "风爆术",
+      "new": "风爆术（辅）"
+    },
+    {
+      "name": "Living Lightning",
+      "old": "活体闪电",
+      "new": "活体闪电（辅）"
+    },
+    {
+      "name": "Excommunicate",
+      "old": "神圣驱逐(辅）",
+      "new": "神圣驱逐（辅）"
+    }
+  ],
+  "tagStrings": {
+    "Projectile, Spell, AoE, Fire": "投射物，法术，效果区域，火焰",
+    "Projectile, Spell, AoE, Duration, Fire": "投射物，法术，效果区域，持续时间，火焰",
+    "Projectile, Spell, AoE, Vaal, Fire": "投射物，法术，效果区域，瓦尔，火焰",
+    "Spell, AoE, Cold, Nova": "法术，效果区域，冰霜，新星",
+    "Spell, AoE, Vaal, Cold, Nova": "法术，效果区域，瓦尔，冰霜，新星",
+    "Attack, AoE, Melee, Movement, Travel, Slam": "攻击，效果区域，近战，位移，旅行，猛击",
+    "Movement, AoE, Channelling, Attack, Melee, Lightning": "位移，效果区域，持续吟唱，攻击，近战，闪电",
+    "AoE, Channelling, Attack, Melee, Lightning": "效果区域，持续吟唱，攻击，近战，闪电",
+    "Attack, AoE, Channelling, Melee": "攻击，效果区域，持续吟唱，近战",
+    "Critical, Attack, AoE, Channelling, Melee": "暴击，攻击，效果区域，持续吟唱，近战",
+    "Attack, AoE, Melee, Lightning": "攻击，效果区域，近战，闪电",
+    "Attack, AoE, Melee, Lightning, Duration": "攻击，效果区域，近战，闪电，持续时间",
+    "Attack, AoE, Melee, Slam": "攻击，效果区域，近战，猛击",
+    "Attack, AoE, Melee, Vaal, Slam": "攻击，效果区域，近战，瓦尔，猛击",
+    "Attack, AoE, Melee": "攻击，效果区域，近战",
+    "Attack, Melee, AoE, Movement, Travel, Physical": "攻击，近战，效果区域，位移，旅行，物理",
+    "Warcry, AoE, Duration": "战吼，效果区域，持续时间",
+    "Attack, Melee, Strike, Physical": "攻击，近战，打击，物理",
+    "Attack, Melee, Strike": "攻击，近战，打击",
+    "Attack, Melee, Strike, Duration, Vaal, Physical": "攻击，近战，打击，持续时间，瓦尔，物理",
+    "Attack, AoE, Melee, Physical": "攻击，效果区域，近战，物理",
+    "Attack, Melee, Strike, Fire, Cold, Lightning, AoE, Prismatic": "攻击，近战，打击，火焰，冰霜，闪电，效果区域，虹光",
+    "Attack, Projectile, Fire, Cold, Lightning, AoE, Bow": "攻击，投射物，火焰，冰霜，闪电，效果区域，弓箭",
+    "Spell, Duration, Guard": "法术，持续时间，护卫",
+    "Spell, Duration, Vaal, Guard": "法术，持续时间，瓦尔，护卫",
+    "Critical, Attack, Melee, Strike": "暴击，攻击，近战，打击",
+    "Attack, Melee, Movement, Travel": "攻击，近战，位移，旅行",
+    "Attack, Projectile, Bow": "攻击，投射物，弓箭",
+    "Spell, AoE, Fire": "法术，效果区域，火焰",
+    "Spell, AoE, Vaal, Fire": "法术，效果区域，瓦尔，火焰",
+    "Spell, AoE, Fire, Duration": "法术，效果区域，火焰，持续时间",
+    "Spell, Projectile, AoE, Physical": "法术，投射物，效果区域，物理",
+    "Fire, Physical, Support": "火焰，物理，辅助",
+    "Attack, Support": "攻击，辅助",
+    "Support, Projectile": "辅助，投射物",
+    "Cold, Support": "冰霜，辅助",
+    "Support, AoE": "辅助，效果区域",
+    "Lightning, Support": "闪电，辅助",
+    "Spell, AoE, Cold, Duration": "法术，效果区域，冰霜，持续时间",
+    "Critical, Spell, AoE, Cold": "暴击，法术，效果区域，冰霜",
+    "Spell, AoE, Duration, Vaal, Cold": "法术，效果区域，持续时间，瓦尔，冰霜",
+    "Spell, Minion": "法术，召唤生物",
+    "Attack, Projectile, AoE, Duration, Chaos, Bow": "攻击，投射物，效果区域，持续时间，混沌，弓箭",
+    "Attack, Projectile, AoE, Chaos, Bow": "攻击，投射物，效果区域，混沌，弓箭",
+    "Spell, Duration, Physical": "法术，持续时间，物理",
+    "Spell, AoE, Fire, Vaal, Duration": "法术，效果区域，火焰，瓦尔，持续时间",
+    "Spell, AoE, Fire, Cold, Lightning, Nova": "法术，效果区域，火焰，冰霜，闪电，新星",
+    "Spell": "法术",
+    "Spell, Vaal": "法术，瓦尔",
+    "Critical, Support": "暴击，辅助",
+    "Support": "辅助",
+    "Chaos, Support": "混沌，辅助",
+    "Attack, Melee, Strike, Movement, Duration": "攻击，近战，打击，位移，持续时间",
+    "Critical, Attack, Melee, Strike, Movement, Duration": "暴击，攻击，近战，打击，位移，持续时间",
+    "Attack, Melee, Strike, Movement, Vaal, Duration": "攻击，近战，打击，位移，瓦尔，持续时间",
+    "Spell, Projectile, Duration, Lightning": "法术，投射物，持续时间，闪电",
+    "Spell, Projectile, Duration, Vaal, Lightning": "法术，投射物，持续时间，瓦尔，闪电",
+    "Critical, Spell, Projectile, Cold": "暴击，法术，投射物，冰霜",
+    "Spell, Projectile, Cold": "法术，投射物，冰霜",
+    "Support, Trap": "辅助，陷阱",
+    "Spell, Minion, Duration": "法术，召唤生物，持续时间",
+    "Attack, AoE, Melee, Strike, Fire, Duration": "攻击，效果区域，近战，打击，火焰，持续时间",
+    "Attack, Melee, Strike, Cold": "攻击，近战，打击，冰霜",
+    "Critical, Attack, Melee, Strike, Cold": "暴击，攻击，近战，打击，冰霜",
+    "Attack, Melee, Strike, Duration, AoE, Vaal, Cold": "攻击，近战，打击，持续时间，效果区域，瓦尔，冰霜",
+    "Spell, Duration, Cold": "法术，持续时间，冰霜",
+    "Spell, Duration": "法术，持续时间",
+    "Spell, AoE, Lightning, Nova": "法术，效果区域，闪电，新星",
+    "Attack, Duration, Melee, Strike, Chaos": "攻击，持续时间，近战，打击，混沌",
+    "Spell, Duration, Movement, Physical, Travel": "法术，持续时间，位移，物理，旅行",
+    "Melee, Physical, Support, Attack": "近战，物理，辅助，攻击",
+    "Support, Spell": "辅助，法术",
+    "Attack, Projectile, AoE, Duration, Fire, Bow": "攻击，投射物，效果区域，持续时间，火焰，弓箭",
+    "Spell, AoE, Duration, Curse, Hex": "法术，效果区域，持续时间，诅咒，魔蛊",
+    "Spell, Curse, Mark": "法术，诅咒，印记",
+    "Critical, Spell, Curse, Mark": "暴击，法术，诅咒，印记",
+    "Spell, AoE, Duration, Chaos, Curse, Hex": "法术，效果区域，持续时间，混沌，诅咒，魔蛊",
+    "Spell, AoE, Duration, Movement, Lightning, Travel": "法术，效果区域，持续时间，位移，闪电，旅行",
+    "Spell, AoE, Duration, Vaal, Lightning, Movement, Travel": "法术，效果区域，持续时间，瓦尔，闪电，位移，旅行",
+    "Spell, Minion, Duration, Prismatic": "法术，召唤生物，持续时间，虹光",
+    "Spell, Minion, Duration, Vaal": "法术，召唤生物，持续时间，瓦尔",
+    "Attack, Minion, Duration, Melee, Strike": "攻击，召唤生物，持续时间，近战，打击",
+    "Attack, AoE, Projectile, Bow": "攻击，效果区域，投射物，弓箭",
+    "Attack, AoE, Projectile, Vaal, Bow": "攻击，效果区域，投射物，瓦尔，弓箭",
+    "Support, Minion": "辅助，召唤生物",
+    "Support, Duration": "辅助，持续时间",
+    "Cold, Fire, Support": "冰霜，火焰，辅助",
+    "Fire, Support": "火焰，辅助",
+    "Movement, Support, Minion": "位移，辅助，召唤生物",
+    "Attack, Physical, Support, Melee": "攻击，物理，辅助，近战",
+    "Spell, AoE, Duration, Fire": "法术，效果区域，持续时间，火焰",
+    "Attack, Projectile, Melee, Strike, Lightning": "攻击，投射物，近战，打击，闪电",
+    "Attack, Projectile, Melee, Strike, Lightning, Chaining": "攻击，投射物，近战，打击，闪电，连锁",
+    "Attack, Melee, Strike, Duration, Vaal, Lightning, Projectile": "攻击，近战，打击，持续时间，瓦尔，闪电，投射物",
+    "Spell, Lightning, Chaining": "法术，闪电，连锁",
+    "Arcane, Spell, AoE, Duration, Lightning": "奥术，法术，效果区域，持续时间，闪电",
+    "Spell, AoE, Duration, Fire, Physical, Guard": "法术，效果区域，持续时间，火焰，物理，护卫",
+    "Spell, AoE, Duration, Fire, Physical, Vaal, Guard": "法术，效果区域，持续时间，火焰，物理，瓦尔，护卫",
+    "Critical, Attack, Projectile": "暴击，攻击，投射物",
+    "Attack, Projectile, Lightning": "攻击，投射物，闪电",
+    "Critical, Attack, Projectile, Vaal": "暴击，攻击，投射物，瓦尔",
+    "Attack, Projectile, Duration, Physical, Bow": "攻击，投射物，持续时间，物理，弓箭",
+    "Attack, Melee, Strike, Duration, Physical": "攻击，近战，打击，持续时间，物理",
+    "Attack, AoE, Projectile, Lightning, Bow": "攻击，效果区域，投射物，闪电，弓箭",
+    "Attack, Projectile, Lightning, Bow": "攻击，投射物，闪电，弓箭",
+    "Aura, Spell, AoE": "光环，法术，效果区域",
+    "Aura, Spell, AoE, Duration, Vaal": "光环，法术，效果区域，持续时间，瓦尔",
+    "Aura, Spell, AoE, Physical": "光环，法术，效果区域，物理",
+    "Aura, Spell, AoE, Fire": "光环，法术，效果区域，火焰",
+    "Aura, Spell, AoE, Cold": "光环，法术，效果区域，冰霜",
+    "Aura, Spell, AoE, Lightning": "光环，法术，效果区域，闪电",
+    "Attack, Projectile, Fire, Bow": "攻击，投射物，火焰，弓箭",
+    "Attack, Projectile, AoE, Vaal, Fire, Bow": "攻击，投射物，效果区域，瓦尔，火焰，弓箭",
+    "Cold, Fire, Lightning, Support, AoE": "冰霜，火焰，闪电，辅助，效果区域",
+    "Aura, Support": "光环，辅助",
+    "Projectile, Attack, Support": "投射物，攻击，辅助",
+    "Projectile, Physical, Support": "投射物，物理，辅助",
+    "Spell, Support": "法术，辅助",
+    "Support, Spell, Totem": "辅助，法术，图腾",
+    "Support, Mine": "辅助，地雷",
+    "Mine, Spell": "地雷，法术",
+    "Totem, Spell, AoE, Physical, Nova": "图腾，法术，效果区域，物理，新星",
+    "Totem, Aura, Spell, AoE": "图腾，光环，法术，效果区域",
+    "Mine, Critical, Spell, Projectile, Cold, Aura, AoE": "地雷，暴击，法术，投射物，冰霜，光环，效果区域",
+    "Trap, Spell, Duration": "陷阱，法术，持续时间",
+    "Trap, Spell, Duration, Physical": "陷阱，法术，持续时间，物理",
+    "Trap, Spell, Duration, AoE, Fire": "陷阱，法术，持续时间，效果区域，火焰",
+    "Totem, Spell, AoE": "图腾，法术，效果区域",
+    "Totem, Spell": "图腾，法术",
+    "Spell, Projectile, Physical": "法术，投射物，物理",
+    "Spell, Projectile, Physical, Duration": "法术，投射物，物理，持续时间",
+    "Attack, Projectile, AoE, Cold, Bow": "攻击，投射物，效果区域，冰霜，弓箭",
+    "Spell, Projectile, Duration, AoE, Cold": "法术，投射物，持续时间，效果区域，冰霜",
+    "Spell, Chaining, Lightning": "法术，连锁，闪电",
+    "Spell, Lightning": "法术，闪电",
+    "Spell, Chaining, Vaal, Lightning, Duration": "法术，连锁，瓦尔，闪电，持续时间",
+    "Spell, Duration, Cold, Vaal": "法术，持续时间，冰霜，瓦尔",
+    "Totem, Spell, Projectile, Fire, Channelling, Physical, AoE": "图腾，法术，投射物，火焰，持续吟唱，物理，效果区域",
+    "Bow, Projectile, Support, Totem": "弓箭，投射物，辅助，图腾",
+    "Support, Chaining, Projectile": "辅助，连锁，投射物",
+    "Spell, AoE, Duration, Fire, Curse, Hex": "法术，效果区域，持续时间，火焰，诅咒，魔蛊",
+    "Spell, AoE, Duration, Cold, Curse, Hex": "法术，效果区域，持续时间，冰霜，诅咒，魔蛊",
+    "Spell, AoE, Duration, Lightning, Curse, Hex": "法术，效果区域，持续时间，闪电，诅咒，魔蛊",
+    "AoE, Spell, Lightning, Channelling, Duration, Physical": "效果区域，法术，闪电，持续吟唱，持续时间，物理",
+    "Spell, Fire, Channelling, AoE": "法术，火焰，持续吟唱，效果区域",
+    "Attack, AoE, Melee, Movement, Channelling": "攻击，效果区域，近战，位移，持续吟唱",
+    "Attack, AoE, Melee, Duration, Vaal, Movement, Channelling": "攻击，效果区域，近战，持续时间，瓦尔，位移，持续吟唱",
+    "Attack, Melee, Support": "攻击，近战，辅助",
+    "Support, Melee, Attack, Strike, AoE": "辅助，近战，攻击，打击，效果区域",
+    "Spell, Totem, Fire": "法术，图腾，火焰",
+    "Spell, Totem, Fire, AoE, Duration": "法术，图腾，火焰，效果区域，持续时间",
+    "Support, Hex, Trigger": "辅助，魔蛊，触发",
+    "Attack, AoE, Melee, Vaal": "攻击，效果区域，近战，瓦尔",
+    "Critical, Support, Spell, Trigger": "暴击，辅助，法术，触发",
+    "Support, Melee, Attack, Spell, Trigger": "辅助，近战，攻击，法术，触发",
+    "Exceptional, Support": "卓越，辅助",
+    "Trap, Critical, Spell, Projectile, Lightning": "陷阱，暴击，法术，投射物，闪电",
+    "Trap, Critical, Spell, Projectile, Duration, Vaal, Lightning": "陷阱，暴击，法术，投射物，持续时间，瓦尔，闪电",
+    "Mine, Spell, AoE, Duration, Movement, Travel, Blink": "地雷，法术，效果区域，持续时间，位移，旅行，闪现",
+    "Support, Melee, Attack": "辅助，近战，攻击",
+    "Spell, Minion, Lightning": "法术，召唤生物，闪电",
+    "Attack, Projectile, Physical": "攻击，投射物，物理",
+    "Attack, Projectile, Cold": "攻击，投射物，冰霜",
+    "Attack, Projectile": "攻击，投射物",
+    "Trap, Attack, Projectile": "陷阱，攻击，投射物",
+    "Attack, Projectile, Vaal": "攻击，投射物，瓦尔",
+    "Support, Spell, Trigger": "辅助，法术，触发",
+    "Duration, Minion, Spell, Physical": "持续时间，召唤生物，法术，物理",
+    "Duration, Minion, Spell": "持续时间，召唤生物，法术",
+    "Aura, Spell, AoE, Duration, Vaal, Fire": "光环，法术，效果区域，持续时间，瓦尔，火焰",
+    "Aura, Spell, AoE, Duration, Vaal, Cold": "光环，法术，效果区域，持续时间，瓦尔，冰霜",
+    "Aura, Spell, AoE, Duration, Vaal, Lightning": "光环，法术，效果区域，持续时间，瓦尔，闪电",
+    "Spell, AoE, Duration, Lightning": "法术，效果区域，持续时间，闪电",
+    "Spell, AoE, Duration, Physical": "法术，效果区域，持续时间，物理",
+    "Spell, AoE, Duration, Vaal, Lightning": "法术，效果区域，持续时间，瓦尔，闪电",
+    "Spell, AoE, Fire, Channelling": "法术，效果区域，火焰，持续吟唱",
+    "Spell, AoE, Vaal, Fire, Channelling": "法术，效果区域，瓦尔，火焰，持续吟唱",
+    "Spell, Projectile, AoE, Lightning": "法术，投射物，效果区域，闪电",
+    "Spell, AoE, Lightning, Orb": "法术，效果区域，闪电，法球",
+    "Projectile, Attack, Physical, Chaos, Support": "投射物，攻击，物理，混沌，辅助",
+    "Spell, Minion, Duration, Fire": "法术，召唤生物，持续时间，火焰",
+    "Spell, AoE, Duration, Chaos": "法术，效果区域，持续时间，混沌",
+    "Minion, Spell, Duration": "召唤生物，法术，持续时间",
+    "Spell, AoE, Cold, Physical": "法术，效果区域，冰霜，物理",
+    "Attack, Projectile, AoE, Melee, Strike, Fire": "攻击，投射物，效果区域，近战，打击，火焰",
+    "Spell, Duration, Minion": "法术，持续时间，召唤生物",
+    "Mine, Spell, Projectile, Fire, AoE, Aura, Nova": "地雷，法术，投射物，火焰，效果区域，光环，新星",
+    "Support, Aura": "辅助，光环",
+    "Spell, AoE, Fire, Herald, Duration": "法术，效果区域，火焰，捷，持续时间",
+    "Spell, AoE, Cold, Herald": "法术，效果区域，冰霜，捷",
+    "Spell, AoE, Duration, Lightning, Herald": "法术，效果区域，持续时间，闪电，捷",
+    "Spell, Herald, Minion, Chaos, Physical": "法术，捷，召唤生物，混沌，物理",
+    "Spell, Herald, Minion, Duration, Physical": "法术，捷，召唤生物，持续时间，物理",
+    "Physical, Spell, Curse, Mark": "物理，法术，诅咒，印记",
+    "Critical, Spell, AoE, Lightning, Channelling": "暴击，法术，效果区域，闪电，持续吟唱",
+    "Spell, AoE, Lightning, Channelling": "法术，效果区域，闪电，持续吟唱",
+    "Attack, Projectile, AoE": "攻击，投射物，效果区域",
+    "Attack, Projectile, AoE, Physical": "攻击，投射物，效果区域，物理",
+    "Attack, Minion, Duration, Movement, Travel, Bow": "攻击，召唤生物，持续时间，位移，旅行，弓箭",
+    "Attack, Minion, Duration, Movement, Travel, Prismatic, Bow": "攻击，召唤生物，持续时间，位移，旅行，虹光，弓箭",
+    "Attack, Melee, AoE, Cold, Physical, Retaliation": "攻击，近战，效果区域，冰霜，物理，反击",
+    "Attack, Melee, AoE, Retaliation": "攻击，近战，效果区域，反击",
+    "Attack, Melee, AoE, Retaliation, Physical": "攻击，近战，效果区域，反击，物理",
+    "Attack, Melee, Strike, AoE, Duration, Lightning, Chaining": "攻击，近战，打击，效果区域，持续时间，闪电，连锁",
+    "Attack, Melee, Strike, Duration, Lightning, Chaining": "攻击，近战，打击，持续时间，闪电，连锁",
+    "Lightning, Physical, Support": "闪电，物理，辅助",
+    "Attack, Melee, Slam, AoE, Retaliation": "攻击，近战，猛击，效果区域，反击",
+    "Spell, AoE, Lightning, Physical, Retaliation": "法术，效果区域，闪电，物理，反击",
+    "Warcry, AoE, Duration, Retaliation": "战吼，效果区域，持续时间，反击",
+    "Chaos, Minion, Spell, Golem": "混沌，召唤生物，法术，魔像",
+    "Critical, Cold, Minion, Spell, Golem": "暴击，冰霜，召唤生物，法术，魔像",
+    "Cold, Minion, Spell, Golem": "冰霜，召唤生物，法术，魔像",
+    "Fire, Minion, Spell, Golem": "火焰，召唤生物，法术，魔像",
+    "Lightning, Minion, Spell, Golem": "闪电，召唤生物，法术，魔像",
+    "Support, Hex, Aura": "辅助，魔蛊，光环",
+    "Attack, AoE, Melee, Cold, Slam": "攻击，效果区域，近战，冰霜，猛击",
+    "Warcry, AoE, Duration, Fire, Attack, Melee, Trigger": "战吼，效果区域，持续时间，火焰，攻击，近战，触发",
+    "Spell, Movement, Duration, Fire, Travel, Blink": "法术，位移，持续时间，火焰，旅行，闪现",
+    "Spell, Movement, Duration, Fire": "法术，位移，持续时间，火焰",
+    "Attack, Support, Melee": "攻击，辅助，近战",
+    "Attack, Projectile, Melee, Strike, Cold": "攻击，投射物，近战，打击，冰霜",
+    "Attack, Melee, Strike, Cold, AoE, Duration": "攻击，近战，打击，冰霜，效果区域，持续时间",
+    "Lightning, Support, Duration": "闪电，辅助，持续时间",
+    "Spell, AoE, Fire, Projectile, Chaining": "法术，效果区域，火焰，投射物，连锁",
+    "Support, Trap, Mine": "辅助，陷阱，地雷",
+    "Attack, Melee, Strike, Lightning, Cold, Fire, Projectile, AoE, Chaining, Prismatic": "攻击，近战，打击，闪电，冰霜，火焰，投射物，效果区域，连锁，虹光",
+    "Trap, Spell, AoE, Cold": "陷阱，法术，效果区域，冰霜",
+    "Fire, Attack, AoE, Projectile, Bow": "火焰，攻击，效果区域，投射物，弓箭",
+    "Fire, Attack, AoE, Projectile, Duration, Bow": "火焰，攻击，效果区域，投射物，持续时间，弓箭",
+    "Lightning, Attack, Projectile, AoE, Bow": "闪电，攻击，投射物，效果区域，弓箭",
+    "Lightning, Attack, AoE, Bow": "闪电，攻击，效果区域，弓箭",
+    "Spell, AoE, Physical, Duration": "法术，效果区域，物理，持续时间",
+    "Critical, Spell, AoE, Physical": "暴击，法术，效果区域，物理",
+    "Spell, AoE, Physical, Arcane, Duration": "法术，效果区域，物理，奥术，持续时间",
+    "Critical, Spell, AoE, Duration, Vaal, Physical": "暴击，法术，效果区域，持续时间，瓦尔，物理",
+    "Spell, AoE, Duration, Cold, Orb": "法术，效果区域，持续时间，冰霜，法球",
+    "Spell, AoE, Duration, Cold": "法术，效果区域，持续时间，冰霜",
+    "Attack, Projectile, Totem, Bow": "攻击，投射物，图腾，弓箭",
+    "Lightning, Spell, AoE, Chaining, Orb": "闪电，法术，效果区域，连锁，法球",
+    "Minion, Spell, Golem, Physical": "召唤生物，法术，魔像，物理",
+    "Attack, AoE, Melee, Duration, Slam": "攻击，效果区域，近战，持续时间，猛击",
+    "Spell, AoE, Duration, Chaos, Channelling": "法术，效果区域，持续时间，混沌，持续吟唱",
+    "Spell, Chaos, AoE, Channelling, Duration": "法术，混沌，效果区域，持续吟唱，持续时间",
+    "Spell, Projectile, Duration, Chaos, AoE": "法术，投射物，持续时间，混沌，效果区域",
+    "Spell, Critical, Support": "法术，暴击，辅助",
+    "Trap, Support": "陷阱，辅助",
+    "Spell, AoE, Cold, Duration, Nova": "法术，效果区域，冰霜，持续时间，新星",
+    "Minion, Spell, AoE, Chaining, Chaos, Nova": "召唤生物，法术，效果区域，连锁，混沌，新星",
+    "Spell, AoE, Chaos, Nova": "法术，效果区域，混沌，新星",
+    "Spell, Fire, Duration, Channelling": "法术，火焰，持续时间，持续吟唱",
+    "Support, Channelling, Spell, Trigger": "辅助，持续吟唱，法术，触发",
+    "Fire, Support, AoE": "火焰，辅助，效果区域",
+    "Attack, Physical, Support": "攻击，物理，辅助",
+    "Physical, Support": "物理，辅助",
+    "Slam, Support, Melee, Attack, Strike": "猛击，辅助，近战，攻击，打击",
+    "Attack, Support, Duration": "攻击，辅助，持续时间",
+    "Arcane, Support, Spell, Duration": "奥术，辅助，法术，持续时间",
+    "Spell, AoE, Fire, Duration, Projectile, Orb": "法术，效果区域，火焰，持续时间，投射物，法球",
+    "Movement, Spell, AoE, Fire, Travel": "位移，法术，效果区域，火焰，旅行",
+    "Movement, Spell, AoE, Fire, Travel, Minion": "位移，法术，效果区域，火焰，旅行，召唤生物",
+    "Fire, Attack, AoE, Melee, Slam": "火焰，攻击，效果区域，近战，猛击",
+    "Support, Channelling": "辅助，持续吟唱",
+    "AoE, Spell, Support": "效果区域，法术，辅助",
+    "Support, Melee, Attack, Strike": "辅助，近战，攻击，打击",
+    "Bow, Attack, Support, Duration": "弓箭，攻击，辅助，持续时间",
+    "Spell, AoE, Duration, Curse, Physical, Hex": "法术，效果区域，持续时间，诅咒，物理，魔蛊",
+    "Trap, Spell, AoE, Fire, Physical": "陷阱，法术，效果区域，火焰，物理",
+    "Trap, Spell, AoE, Physical": "陷阱，法术，效果区域，物理",
+    "Trap, Spell, Duration, AoE, Cold": "陷阱，法术，持续时间，效果区域，冰霜",
+    "Trap, Critical, Spell, Duration, AoE, Lightning": "陷阱，暴击，法术，持续时间，效果区域，闪电",
+    "Trap, Spell, Duration, AoE, Lightning": "陷阱，法术，持续时间，效果区域，闪电",
+    "Trap, Spell, Duration, AoE, Physical": "陷阱，法术，持续时间，效果区域，物理",
+    "Attack, AoE, Melee, Duration, Vaal, Slam": "攻击，效果区域，近战，持续时间，瓦尔，猛击",
+    "Spell, Chaos, AoE, Duration, Vaal, Nova, Channelling": "法术，混沌，效果区域，持续时间，瓦尔，新星，持续吟唱",
+    "Critical, Support, Trap": "暴击，辅助，陷阱",
+    "Critical, Support, Mine": "暴击，辅助，地雷",
+    "Fire, Melee, Attack, AoE, Movement, Duration, Slam": "火焰，近战，攻击，效果区域，位移，持续时间，猛击",
+    "Lightning, Melee, Attack, AoE, Duration, Strike, Aura": "闪电，近战，攻击，效果区域，持续时间，打击，光环",
+    "Lightning, Melee, Attack, AoE, Strike": "闪电，近战，攻击，效果区域，打击",
+    "Attack, Projectile, Channelling, Chaos, Bow": "攻击，投射物，持续吟唱，混沌，弓箭",
+    "Attack, Projectile, Chaos, Bow": "攻击，投射物，混沌，弓箭",
+    "Attack, AoE, Chaos, Duration, Projectile, Bow": "攻击，效果区域，混沌，持续时间，投射物，弓箭",
+    "Minion, Spell": "召唤生物，法术",
+    "Chaos, Physical, Attack, Support, Duration": "混沌，物理，攻击，辅助，持续时间",
+    "Cold, Spell, Channelling, AoE, Duration, Projectile, Orb": "冰霜，法术，持续吟唱，效果区域，持续时间，投射物，法球",
+    "Lightning, Spell, AoE, Chaining, Duration, Brand": "闪电，法术，效果区域，连锁，持续时间，烙印",
+    "AoE, Spell, Duration, Aura, Physical": "效果区域，法术，持续时间，光环，物理",
+    "AoE, Spell, Duration, Aura": "效果区域，法术，持续时间，光环",
+    "Attack, Projectile, AoE, Physical, Duration": "攻击，投射物，效果区域，物理，持续时间",
+    "Totem, Support": "图腾，辅助",
+    "Spell, AoE, Fire, Duration, Brand": "法术，效果区域，火焰，持续时间，烙印",
+    "Brand, Spell": "烙印，法术",
+    "Fire, Spell, AoE, Duration, Physical": "火焰，法术，效果区域，持续时间，物理",
+    "Chaos, Spell, AoE, Duration, Projectile": "混沌，法术，效果区域，持续时间，投射物",
+    "Chaos, Spell, Projectile": "混沌，法术，投射物",
+    "Chaos, Trigger, Spell, AoE, Duration, Hex": "混沌，触发，法术，效果区域，持续时间，魔蛊",
+    "Spell, AoE, Duration, Fire, Lightning, Physical": "法术，效果区域，持续时间，火焰，闪电，物理",
+    "Spell, AoE, Duration, Physical, Fire, Nova": "法术，效果区域，持续时间，物理，火焰，新星",
+    "Aura, Critical, Spell, AoE": "光环，暴击，法术，效果区域",
+    "Lightning, Spell, AoE, Channelling, Physical": "闪电，法术，效果区域，持续吟唱，物理",
+    "Spell, Movement, Travel, Blink": "法术，位移，旅行，闪现",
+    "Attack, Melee, AoE, Duration": "攻击，近战，效果区域，持续时间",
+    "Spell, Stance": "法术，姿态",
+    "Physical, Attack, AoE, Melee, Slam": "物理，攻击，效果区域，近战，猛击",
+    "Attack, AoE, Movement, Melee": "攻击，效果区域，位移，近战",
+    "Attack, Melee": "攻击，近战",
+    "Support, Melee, Attack, Duration": "辅助，近战，攻击，持续时间",
+    "Support, Melee, Attack, AoE": "辅助，近战，攻击，效果区域",
+    "Spell, Movement, Duration, Cold, Travel, Blink, AoE": "法术，位移，持续时间，冰霜，旅行，闪现，效果区域",
+    "Spell, Movement, Cold, Travel, AoE": "法术，位移，冰霜，旅行，效果区域",
+    "Spell, Aura, AoE, Stance, Physical": "法术，光环，效果区域，姿态，物理",
+    "Spell, AoE, Aura, Physical": "法术，效果区域，光环，物理",
+    "AoE, Support, Melee, Attack": "效果区域，辅助，近战，攻击",
+    "Attack, Projectile, Chaos": "攻击，投射物，混沌",
+    "Physical, Minion, Spell, Golem": "物理，召唤生物，法术，魔像",
+    "Travel, AoE, Chaos, Movement, Blink, Spell, Duration": "旅行，效果区域，混沌，位移，闪现，法术，持续时间",
+    "Spell, Chaos, AoE": "法术，混沌，效果区域",
+    "Support, Minion, Duration": "辅助，召唤生物，持续时间",
+    "Support, Minion, Spell, Duration": "辅助，召唤生物，法术，持续时间",
+    "Attack, Critical, Support": "攻击，暴击，辅助",
+    "Mine, Spell, AoE, Lightning, Aura, Nova": "地雷，法术，效果区域，闪电，光环，新星",
+    "Trap, Mine, Spell, Minion, Cold, Lightning, AoE, Aura": "陷阱，地雷，法术，召唤生物，冰霜，闪电，效果区域，光环",
+    "Mine, Support, AoE, Aura": "地雷，辅助，效果区域，光环",
+    "Fire, AoE, Support, Minion": "火焰，效果区域，辅助，召唤生物",
+    "Attack, Melee, Strike, AoE, Duration, Chaos": "攻击，近战，打击，效果区域，持续时间，混沌",
+    "Attack, Projectile, Chaos, Duration": "攻击，投射物，混沌，持续时间",
+    "Attack, Projectile, Totem, Physical, Bow": "攻击，投射物，图腾，物理，弓箭",
+    "Bow, Attack, Support, Projectile": "弓箭，攻击，辅助，投射物",
+    "Attack, Projectile, AoE, Bow": "攻击，投射物，效果区域，弓箭",
+    "Attack, Totem, AoE, Fire, Projectile, Bow": "攻击，图腾，效果区域，火焰，投射物，弓箭",
+    "Spell, Duration, Guard, Lightning, Arcane": "法术，持续时间，护卫，闪电，奥术",
+    "Spell, AoE, Channelling, Lightning, Duration, Arcane": "法术，效果区域，持续吟唱，闪电，持续时间，奥术",
+    "Spell, AoE, Channelling, Lightning, Duration, Arcane, Movement, Travel, Blink": "法术，效果区域，持续吟唱，闪电，持续时间，奥术，位移，旅行，闪现",
+    "Spell, AoE, Physical": "法术，效果区域，物理",
+    "Spell, AoE, Physical, Nova": "法术，效果区域，物理，新星",
+    "Trigger, Spell": "触发，法术",
+    "Lightning, Arcane, Support, Spell": "闪电，奥术，辅助，法术",
+    "Trigger, Spell, Duration, Brand": "触发，法术，持续时间，烙印",
+    "Warcry, AoE, Duration, Physical": "战吼，效果区域，持续时间，物理",
+    "Spell, AoE, Physical, Lightning, Duration, Brand": "法术，效果区域，物理，闪电，持续时间，烙印",
+    "Spell, AoE, Cold, Duration, Brand": "法术，效果区域，冰霜，持续时间，烙印",
+    "Attack, AoE, Melee, Slam, Duration": "攻击，效果区域，近战，猛击，持续时间",
+    "Slam, Attack, Melee, AoE, Support": "猛击，攻击，近战，效果区域，辅助",
+    "Brand, Support": "烙印，辅助",
+    "Warcry, Support": "战吼，辅助",
+    "Spell, AoE, Fire, Projectile": "法术，效果区域，火焰，投射物",
+    "Spell, AoE, Duration, Physical, Chaos, Orb": "法术，效果区域，持续时间，物理，混沌，法球",
+    "Spell, AoE, Lightning": "法术，效果区域，闪电",
+    "Critical, Spell, AoE, Duration, Cold": "暴击，法术，效果区域，持续时间，冰霜",
+    "Spell, AoE, Duration, Lightning, Arcane": "法术，效果区域，持续时间，闪电，奥术",
+    "Support, Hex, Spell, AoE, Chaos, Trigger": "辅助，魔蛊，法术，效果区域，混沌，触发",
+    "Spell, AoE, Chaos, Hex": "法术，效果区域，混沌，魔蛊",
+    "Support, Projectile, Spell": "辅助，投射物，法术",
+    "Spell, AoE, Duration, Cold, Orb, Lightning, Physical": "法术，效果区域，持续时间，冰霜，法球，闪电，物理",
+    "Spell, Chaining, Physical, Duration": "法术，连锁，物理，持续时间",
+    "Spell, Physical, AoE, Duration": "法术，物理，效果区域，持续时间",
+    "Spell, AoE, Chaos, Lightning, Nova, Duration": "法术，效果区域，混沌，闪电，新星，持续时间",
+    "Attack, Melee, AoE": "攻击，近战，效果区域",
+    "Warcry, Critical, Trigger, AoE, Duration": "战吼，暴击，触发，效果区域，持续时间",
+    "Attack, Melee, Slam, AoE, Support, Totem": "攻击，近战，猛击，效果区域，辅助，图腾",
+    "Spell, Minion, Duration, Physical, Lightning, AoE": "法术，召唤生物，持续时间，物理，闪电，效果区域",
+    "Spell, AoE, Chaos, Projectile": "法术，效果区域，混沌，投射物",
+    "Critical, Spell, Movement, Duration, Travel": "暴击，法术，位移，持续时间，旅行",
+    "Spell, AoE, Lightning, Arcane": "法术，效果区域，闪电，奥术",
+    "Trap, Attack, AoE": "陷阱，攻击，效果区域",
+    "Trap, Attack, AoE, Duration": "陷阱，攻击，效果区域，持续时间",
+    "Trap, Attack, AoE, Physical": "陷阱，攻击，效果区域，物理",
+    "Attack, AoE, Lightning, Projectile, Bow": "攻击，效果区域，闪电，投射物，弓箭",
+    "Attack, Melee, AoE, Physical": "攻击，近战，效果区域，物理",
+    "Attack, Melee, AoE, Fire": "攻击，近战，效果区域，火焰",
+    "Projectile, Support, Totem": "投射物，辅助，图腾",
+    "Physical, Minion, Spell": "物理，召唤生物，法术",
+    "Attack, Melee, Strike, AoE, Duration, Physical": "攻击，近战，打击，效果区域，持续时间，物理",
+    "Attack, Melee, Strike, AoE": "攻击，近战，打击，效果区域",
+    "Attack, AoE, Fire, Cold, Lightning, Projectile": "攻击，效果区域，火焰，冰霜，闪电，投射物",
+    "Critical, Attack, AoE, Fire, Cold, Lightning, Projectile": "暴击，攻击，效果区域，火焰，冰霜，闪电，投射物",
+    "Attack, AoE, Chaos, Projectile": "攻击，效果区域，混沌，投射物",
+    "Attack, AoE, Chaos, Projectile, Chaining": "攻击，效果区域，混沌，投射物，连锁",
+    "Spell, Duration, Physical, AoE, Orb": "法术，持续时间，物理，效果区域，法球",
+    "Spell, Duration, Physical, AoE, Orb, Fire, Cold, Lightning, Prismatic": "法术，持续时间，物理，效果区域，法球，火焰，冰霜，闪电，虹光",
+    "Spell, Duration, Link": "法术，持续时间，羁绊",
+    "Spell, Duration, Link, Fire": "法术，持续时间，羁绊，火焰",
+    "Spell, Duration, Link, Lightning, Arcane": "法术，持续时间，羁绊，闪电，奥术",
+    "Trigger, Spell, Duration, Link": "触发，法术，持续时间，羁绊",
+    "Critical, Spell, Duration, Link": "暴击，法术，持续时间，羁绊",
+    "Support, Aura, Duration, Blessing": "辅助，光环，持续时间，祝福",
+    "Support, Mark, Trigger": "辅助，印记，触发",
+    "Support, Aura, Blessing": "辅助，光环，祝福",
+    "Spell, AoE, Duration, Lightning, Chaining, Orb": "法术，效果区域，持续时间，闪电，连锁，法球",
+    "Spell, Curse, Mark, AoE, Duration, Fire, Chaos": "法术，诅咒，印记，效果区域，持续时间，火焰，混沌",
+    "Melee, Attack, Projectile, AoE, Slam, Fire": "近战，攻击，投射物，效果区域，猛击，火焰",
+    "Melee, Attack, AoE, Slam, Fire": "近战，攻击，效果区域，猛击，火焰",
+    "Melee, Attack, Projectile, AoE, Slam, Fire, Vaal": "近战，攻击，投射物，效果区域，猛击，火焰，瓦尔",
+    "Spell, Cold, Attack, Melee, AoE": "法术，冰霜，攻击，近战，效果区域",
+    "Attack, AoE, Melee, Vaal, Duration": "攻击，效果区域，近战，瓦尔，持续时间",
+    "Attack, Projectile, AoE, Duration, Chaos, Vaal, Bow": "攻击，投射物，效果区域，持续时间，混沌，瓦尔，弓箭",
+    "Attack, Projectile, AoE, Melee, Strike, Fire, Chaining, Vaal": "攻击，投射物，效果区域，近战，打击，火焰，连锁，瓦尔",
+    "AoE, Duration, Support, Hex": "效果区域，持续时间，辅助，魔蛊",
+    "Support, Hex": "辅助，魔蛊",
+    "Attack, Projectile, Chaos, Duration, Vaal": "攻击，投射物，混沌，持续时间，瓦尔",
+    "Lightning, Melee, Attack, AoE, Duration, Strike, Aura, Vaal": "闪电，近战，攻击，效果区域，持续时间，打击，光环，瓦尔",
+    "Attack, AoE, Channelling, Melee, Vaal": "攻击，效果区域，持续吟唱，近战，瓦尔",
+    "Spell, Physical, AoE, Duration, Vaal": "法术，物理，效果区域，持续时间，瓦尔",
+    "Duration, Minion, Spell, Vaal, Physical": "持续时间，召唤生物，法术，瓦尔，物理",
+    "Attack, AoE, Projectile, Lightning, Vaal, Bow": "攻击，效果区域，投射物，闪电，瓦尔，弓箭",
+    "Spell, Minion, Duration, Physical, Lightning, Vaal, AoE": "法术，召唤生物，持续时间，物理，闪电，瓦尔，效果区域",
+    "Spell, Minion, Duration, Vaal, Attack, Melee, Strike": "法术，召唤生物，持续时间，瓦尔，攻击，近战，打击",
+    "Attack, Projectile, AoE, Cold, Vaal, Duration, Bow": "攻击，投射物，效果区域，冰霜，瓦尔，持续时间，弓箭",
+    "Spell, AoE, Duration, Fire, Vaal": "法术，效果区域，持续时间，火焰，瓦尔",
+    "Totem, Aura, Spell, AoE, Vaal": "图腾，光环，法术，效果区域，瓦尔",
+    "Bow, Support, Trigger": "弓箭，辅助，触发",
+    "Support, Spell, AoE, Fire, Cold, Lightning, Prismatic, Trigger": "辅助，法术，效果区域，火焰，冰霜，闪电，虹光，触发",
+    "Attack, Projectile, Channelling, Physical, Bow": "攻击，投射物，持续吟唱，物理，弓箭",
+    "Attack, Fire, AoE, Projectile, Duration, Bow": "攻击，火焰，效果区域，投射物，持续时间，弓箭",
+    "Attack, AoE, Projectile, Duration, Trigger": "攻击，效果区域，投射物，持续时间，触发",
+    "Attack, AoE, Projectile": "攻击，效果区域，投射物",
+    "Duration, Physical, Attack, AoE, Projectile": "持续时间，物理，攻击，效果区域，投射物",
+    "Attack, AoE, Duration, Lightning, Bow, Projectile, Trigger": "攻击，效果区域，持续时间，闪电，弓箭，投射物，触发",
+    "Attack, Projectile, Duration, AoE": "攻击，投射物，持续时间，效果区域",
+    "Attack, Slam, Melee, AoE, Lightning": "攻击，猛击，近战，效果区域，闪电",
+    "Attack, Melee, AoE, Lightning, Physical, Retaliation": "攻击，近战，效果区域，闪电，物理，反击",
+    "Minion, Attack, Melee, Strike, Lightning, Duration": "召唤生物，攻击，近战，打击，闪电，持续时间",
+    "AoE, Attack, Physical, Duration, Fire": "效果区域，攻击，物理，持续时间，火焰",
+    "AoE, Attack, Physical, Duration, Fire, Orb": "效果区域，攻击，物理，持续时间，火焰，法球",
+    "Physical, Support, Melee, Attack, Strike, Duration": "物理，辅助，近战，攻击，打击，持续时间",
+    "Critical, Support, Minion": "暴击，辅助，召唤生物",
+    "Support, Totem, Spell, AoE, Fire, Projectile, Trigger": "辅助，图腾，法术，效果区域，火焰，投射物，触发",
+    "AoE, Physical, Support, Warcry, Duration": "效果区域，物理，辅助，战吼，持续时间",
+    "Support, Aura, Blessing, Minion": "辅助，光环，祝福，召唤生物",
+    "Chaos, Support, Spell": "混沌，辅助，法术",
+    "Cold, Support, Link, Duration": "冰霜，辅助，羁绊，持续时间",
+    "Bow, Attack, Support, Projectile, Mine": "弓箭，攻击，辅助，投射物，地雷",
+    "Fire, Support, Melee, Attack": "火焰，辅助，近战，攻击",
+    "Warcry, Trigger, Spell": "战吼，触发，法术",
+    "Attack, Support, Trigger, Duration, Spell": "攻击，辅助，触发，持续时间，法术",
+    "Warcry, Support, Melee, Attack": "战吼，辅助，近战，攻击",
+    "Retaliation, Support": "反击，辅助",
+    "Attack, Physical, Critical, Support": "攻击，物理，暴击，辅助",
+    "AoE, Spell, Exceptional, Support": "效果区域，法术，卓越，辅助",
+    "Exceptional, Support, Spell, Trigger": "卓越，辅助，法术，触发",
+    "Exceptional, Spell, Support, Vaal": "卓越，法术，辅助，瓦尔",
+    "Exceptional, Spell, AoE, Support": "卓越，法术，效果区域，辅助",
+    "Exceptional, Support, Vaal": "卓越，辅助，瓦尔",
+    "Exceptional, Physical, Chaos, Support": "卓越，物理，混沌，辅助",
+    "Exceptional, Support, Melee, Attack, Fire, AoE, Trigger": "卓越，辅助，近战，攻击，火焰，效果区域，触发",
+    "Exceptional, Warcry, Support, Attack, AoE, Physical, Trigger, Melee": "卓越，战吼，辅助，攻击，效果区域，物理，触发，近战",
+    "Exceptional, Brand, Support, AoE, Spell, Lightning, Trigger": "卓越，烙印，辅助，效果区域，法术，闪电，触发",
+    "Exceptional, Minion, Cold, Support, Spell, Trigger": "卓越，召唤生物，冰霜，辅助，法术，触发",
+    "Exceptional, Critical, Support, Herald": "卓越，暴击，辅助，捷",
+    "Exceptional, Support, Melee, Attack, Strike": "卓越，辅助，近战，攻击，打击",
+    "Exceptional, Support, Attack, AoE, Melee, Slam, Fire, Trigger": "卓越，辅助，攻击，效果区域，近战，猛击，火焰，触发",
+    "Exceptional, AoE, Duration, Support, Hex, Spell, Chaos": "卓越，效果区域，持续时间，辅助，魔蛊，法术，混沌",
+    "Exceptional, Support, Hex": "卓越，辅助，魔蛊",
+    "Exceptional, Support, Projectile": "卓越，辅助，投射物",
+    "Exceptional, Support, Chaining, Projectile": "卓越，辅助，连锁，投射物",
+    "Exceptional, Chaos, Support": "卓越，混沌，辅助",
+    "Exceptional, Support, Minion": "卓越，辅助，召唤生物",
+    "Exceptional, AoE, Support, Minion": "卓越，效果区域，辅助，召唤生物",
+    "Exceptional, AoE, Support": "卓越，效果区域，辅助",
+    "Exceptional, Support, Trap, Mine": "卓越，辅助，陷阱，地雷",
+    "Exceptional, Critical, Support, AoE, Trigger, Attack, Duration": "卓越，暴击，辅助，效果区域，触发，攻击，持续时间",
+    "Exceptional, Support, Attack, AoE, Duration, Bow": "卓越，辅助，攻击，效果区域，持续时间，弓箭",
+    "Exceptional, Support, Melee, Attack, AoE": "卓越，辅助，近战，攻击，效果区域",
+    "Exceptional, Support, Hex, Aura": "卓越，辅助，魔蛊，光环",
+    "Exceptional, Support, Projectile, Spell, Duration": "卓越，辅助，投射物，法术，持续时间",
+    "Exceptional, Support, Melee, Attack": "卓越，辅助，近战，攻击",
+    "Exceptional, Attack, Melee, Support": "卓越，攻击，近战，辅助",
+    "Exceptional, Cold, Arcane, Support, Spell": "卓越，冰霜，奥术，辅助，法术",
+    "Exceptional, Spell, Support": "卓越，法术，辅助",
+    "Exceptional, Physical, Support, Duration": "卓越，物理，辅助，持续时间",
+    "Exceptional, Spell, Minion, Physical, Support": "卓越，法术，召唤生物，物理，辅助",
+    "Exceptional, Physical, Chaos, Lightning, Support": "卓越，物理，混沌，闪电，辅助",
+    "Exceptional, Spell, Critical, Support": "卓越，法术，暴击，辅助",
+    "Exceptional, Spell, Minion, Support": "卓越，法术，召唤生物，辅助",
+    "Exceptional, Cold, Lightning, Support": "卓越，冰霜，闪电，辅助",
+    "Exceptional, Attack, Support, Slam, AoE, Melee": "卓越，攻击，辅助，猛击，效果区域，近战",
+    "Channelling, Spell, Support": "持续吟唱，法术，辅助",
+    "Support, Attack, Projectile, Trigger, AoE, Duration, Bow": "辅助，攻击，投射物，触发，效果区域，持续时间，弓箭",
+    "Support, AoE, Trigger, Attack, Duration": "辅助，效果区域，触发，攻击，持续时间",
+    "Lightning, Support, Spell, Minion, Duration, Trigger": "闪电，辅助，法术，召唤生物，持续时间，触发",
+    "Lightning, Fire, Physical, Support, Melee, Attack, Duration": "闪电，火焰，物理，辅助，近战，攻击，持续时间",
+    "Support, Warcry, Duration": "辅助，战吼，持续时间",
+    "Physical, Fire, Support, Melee, Attack": "物理，火焰，辅助，近战，攻击",
+    "Exceptional, Projectile, Chaining, AoE, Spell, Pact": "卓越，投射物，连锁，效果区域，法术，契约",
+    "Exceptional, Spell, Pact, AoE, Duration, Projectile, Physical, Trigger": "卓越，法术，契约，效果区域，持续时间，投射物，物理，触发",
+    "Exceptional, Spell, Pact": "卓越，法术，契约",
+    "Exceptional, Channelling, Spell, Pact, Lightning, AoE, Trigger": "卓越，持续吟唱，法术，契约，闪电，效果区域，触发"
+  }
+}

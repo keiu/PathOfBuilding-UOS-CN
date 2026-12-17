@@ -1,0 +1,33 @@
+-- Path of Building - I18n dictionary: banner_aura_skill_stat_descriptions.lua 模板译文
+-- 由 tools/add_banner_aura_skill_stat_descriptions.py 生成；占位符 {0}/{} 必须与原文一致。
+
+return {
+	["Banner applies {0}% increased Critical Strike Chance to Enemies"] = "旗帜使敌人的暴击几率提高 {0}%",
+	["Banner applies {0}% less Accuracy Rating to Enemies"] = "旗帜使敌人的命中值总降 {0}%",
+	["Banner applies {0}% less Damage to Enemies"] = "旗帜使敌人的伤害总降 {0}%",
+	["Banner applies {0}% more Accuracy Rating to Enemies"] = "旗帜使敌人的命中值总增 {0}%",
+	["Banner applies {0}% more Damage to Enemies"] = "旗帜使敌人的伤害总增 {0}%",
+	["Banner applies {0}% reduced Critical Strike Chance to Enemies"] = "旗帜使敌人的暴击几率降低 {0}%",
+	["Banner causes you and Allies to Recover {0} Life when Blocking"] = "旗帜使你和友军在格挡时恢复 {0} 点生命",
+	["Banner grants {0:+d} Damage taken of each Damage Type from Suppressed Hits to You and Allies"] = "旗帜使你和友军受到的被压制击中的每一种类型的伤害 {0:+d}",
+	["Banner grants {0:+d}% Chance to Block Attack Damage to You and Allies"] = "旗帜使你和友军有 {0:+d}% 的几率格挡攻击伤害",
+	["Banner grants {0:+d}% chance to Suppress Spell Damage to You and Allies"] = "旗帜使你和友军有 {0:+d}% 的几率压制法术伤害",
+	["Banner grants {0:+d}% to Damage over Time Multiplier for Bleeding to You and Allies"] = "旗帜使你和友军的流血持续伤害加成 {0:+d}%",
+	["Banner grants {0}% increased Accuracy Rating to You and Allies"] = "旗帜使你和友军的命中值提高 {0}%",
+	["Banner grants {0}% increased Armour and Evasion Rating to You and Allies"] = "旗帜使你和友军的护甲和闪避值提高 {0}%",
+	["Banner grants {0}% increased Impale Effect to You and Allies"] = "旗帜使你和友军的穿刺效果提高 {0}%",
+	["Banner grants {0}% increased Movement Speed to You and Allies"] = "旗帜使你和友军的移动速度加快 {0}%",
+	["Banner grants {0}% less Physical Damage with Melee Skills to You and Allies"] = "旗帜使你和友军的近战技能造成的物理伤害总降 {0}%",
+	["Banner grants {0}% more Physical Damage with Melee Skills to You and Allies"] = "旗帜使你和友军的近战技能造成的物理伤害总增 {0}%",
+	["Banner grants {0}% reduced Accuracy Rating to You and Allies"] = "旗帜使你和友军的命中值降低 {0}%",
+	["Banner grants {0}% reduced Armour and Evasion Rating to You and Allies"] = "旗帜使你和友军的护甲和闪避值降低 {0}%",
+	["Banner grants {0}% reduced Impale Effect to You and Allies"] = "旗帜使你和友军的穿刺效果降低 {0}%",
+	["Banner grants {0}% reduced Movement Speed to You and Allies"] = "旗帜使你和友军的移动速度减慢 {0}%",
+	["Banner lasts {0} seconds"] = "旗帜持续 {0} 秒",
+	["While you have no placed Banner, you can gain Valour"] = "未放置旗帜时，你可以获得胆魄",
+	["You can gain Valour"] = "你可以获得胆魄",
+	["{0}% less Area of Effect per Valour consumed"] = "每消耗一点胆魄使效果范围总降 {0}%",
+	["{0}% less Aura effect per Valour consumed"] = "每消耗一点胆魄使光环效果总降 {0}%",
+	["{0}% more Area of Effect per Valour consumed"] = "每消耗一点胆魄使效果范围总增 {0}%",
+	["{0}% more Aura effect per Valour consumed"] = "每消耗一点胆魄使光环效果总增 {0}%",
+}

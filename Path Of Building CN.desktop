@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Path Of Building CN
+GenericName=Path of Building
+Comment=流放之路 BD 计算器（UOS 中文便携版）
+Exec=/bin/bash -c 'D="$(dirname "$(readlink -f "$0")")"; cd "$D/src" || exit 1; export POB_CJK_FONT="${POB_CJK_FONT:-Noto Sans CJK SC}"; export QT_QPA_PLATFORM="${QT_QPA_PLATFORM:-xcb}"; exec "$D/runtime/pobfrontend"' %k
+Icon=applications-games
+Terminal=false
+Categories=Game;
+StartupNotify=false

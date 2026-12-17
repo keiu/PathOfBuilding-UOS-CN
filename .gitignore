@@ -1,0 +1,28 @@
+# 个人配置与构筑（不入库）
+src/Settings.xml
+src/Builds/
+
+# 运行时生成
+*.log
+Settings.xml
+imgui.ini
+Screenshots/
+
+# 汉化中间产物与缓存
+tools/backup/
+tools/_*.html
+tools/_*.png
+tools/_*.txt
+tools/data/_*
+tools/data/poedb/*.html
+
+# 编辑器/系统
+.idea/
+.vscode/
+*.code-workspace
+.DS_Store
+*.swp
+
+# 构建产物（按需保留发布整包时不忽略 runtime/*.so / pobfrontend）
+__pycache__/
+*.pyc

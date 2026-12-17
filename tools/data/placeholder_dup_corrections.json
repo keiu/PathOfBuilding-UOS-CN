@@ -1,0 +1,22 @@
+{
+  "StatDescriptionsMain.lua": {
+    "Adds {0} to {1} Chaos Damage for each Spider's Web on the Enemy": "敌人身上每有 1 层蜘蛛网，则附加 {0} - {1} 混沌伤害",
+    "Adds {0} to {1} Lightning Damage for each Shocked Enemy you've Killed Recently": "近期内你每击败 1 个感电敌人，则附加 {0}-{1} 基础闪电伤害",
+    "Gain {0} Energy Shield for each Enemy you Hit which is affected by a Spider's Web": "你每击中 1 个被蜘蛛网覆盖的敌人，便获得 {0} 能量护盾",
+    "Gain {0}% of Non-Chaos Damage as extra Chaos Damage per Siphoning Charge": "每有 1 个轮回球，便获得额外混沌伤害，其数值等同于非混沌伤害的 {0}%",
+    "Recover {0} Life when you Ignite an Enemy": "当你点燃 1 个敌人时，回复 {0} 生命",
+    "Take {0} Physical Damage per Second per Siphoning Charge if you've used a Skill Recently": "若你近期内有使用技能，每有 1 个轮回球，则每秒受到 {0} 物理伤害",
+    "{0}% additional Physical Damage Reduction from Hits per Siphoning Charge": "每有 1 个轮回球，便获得 {0}% 击中物理伤害减免",
+    "{0}% chance to Poison per Power Charge": "每拥有 1 个暴击球，有 {0}% 的几率造成中毒",
+    "{0}% chance to gain a Flask Charge when you deal a Critical Strike": "暴击时有 {0}% 的几率获得 1 充能",
+    "{0}% chance to gain a Frenzy Charge when you Stun an Enemy": "晕眩敌人时有 {0}% 的几率获得 1 个狂怒球",
+    "{0}% chance to gain a Power Charge if you Knock an Enemy Back with Melee Damage": "近战伤害击退敌人时，有 {0}% 的几率获得 1 个暴击球",
+    "{0}% chance to gain a Siphoning Charge when you use a Skill": "你使用技能时有 {0}% 的几率获得 1 个轮回球",
+    "{0}% chance to gain an additional Vaal Soul per Enemy Shattered": "击碎敌人时有 {0}% 的几率额外获得 1 个瓦尔灵魂",
+    "{0}% increased Burning Damage if you've Ignited an Enemy Recently": "点燃 1 个敌人后的近期内，燃烧伤害提高 {0}%",
+    "{0}% increased Golem Damage for each Type of Golem you have Summoned": "每 1 个召唤出的不同魔像可使魔像伤害提高 {0}%",
+    "{0}% increased Melee Damage per Endurance Charge": "每 1 个耐力球使近战伤害提高 {0}%",
+    "{0}% increased Recovery rate of Life and Energy Shield per Power Charge": "每有 1 个暴击球，生命和能量护盾回复率提高 {0}%",
+    "{0}% of Spell Damage Leeched as Energy Shield for each Curse on Enemy": "敌人身上每有 1 个诅咒，法术伤害的 {0}% 便转化为能量护盾偷取"
+  }
+}

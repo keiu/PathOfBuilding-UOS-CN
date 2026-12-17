@@ -1,0 +1,18 @@
+{
+  "Common.lua": {
+    "Quality does not increase Defences/Grants +1 to Dexterity per 2% Quality": "品质不会增加其防御/品质每增加2%，增加1点敏捷",
+    "Quality does not increase Defences/Grants +1 to Intelligence per 2% Quality": "品质不会增加其防御/品质每增加2%，增加1点智慧",
+    "Quality does not increase Defences/Grants +1 to Maximum Life per 2% Quality": "品质不会增加其防御/品质每增加2%，最多增加1点生命",
+    "Quality does not increase Defences/Grants +1 to Maximum Mana per 2% Quality": "品质不会增加其防御/品质每增加2%，最多增加1点魔力",
+    "Quality does not increase Defences/Grants +1 to Strength per 2% Quality": "品质不会增加其防御/品质每增加2%，增加1点力量",
+    "Quality does not increase Defences/Grants +1% to Cold Resistance per 2% Quality": "品质不会增加其防御/品质每增加2%，增加1%冰霜抗性",
+    "Quality does not increase Defences/Grants +1% to Fire Resistance per 2% Quality": "品质不会增加其防御/品质每增加2%，增加1%火焰抗性",
+    "Quality does not increase Defences/Grants +1% to Lightning Resistance per 2% Quality": "品质不会增加其防御/品质每增加2%，增加1%闪电抗性",
+    "Quality does not increase Physical Damage/+0.1 metres to Weapon Range per 10% Quality": "品质不会增加其物理伤害/品质每增加10%，武器范围增加 0.1 米",
+    "Quality does not increase Physical Damage/1% increased Attack Speed per 8% Quality": "品质不会增加其物理伤害/品质每增加8%，攻击速度增加1%",
+    "Quality does not increase Physical Damage/1% increased Critical Strike Chance per 4% Quality": "品质不会增加其物理伤害/品质每增加4%，暴击率增加1%",
+    "Quality does not increase Physical Damage/Grants 1% increased Accuracy per 2% Quality": "品质不会增加其物理伤害/品质每增加2%，精度增加1%",
+    "Quality does not increase Physical Damage/Grants 1% increased Area of Effect per 4% Quality": "品质不会增加其物理伤害/品质每增加4%，效果区域增加1%",
+    "Quality does not increase Physical Damage/Grants 1% increased Elemental Damage per 2% Quality": "品质不会增加其物理伤害/品质每增加2%，元素伤害增加1%"
+  }
+}
