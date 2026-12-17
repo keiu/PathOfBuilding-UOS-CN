@@ -70,7 +70,8 @@ jobs:
           TITLE="Path of Building CN UOS 版 $VERSION"
           NOTES="可直接下载的 UOS/Linux 可运行整包，解压后用 \\\`run.sh\\\` 或双击 \\\`.desktop\\\` 启动。\n\n- tar.gz / zip：解压得到 PathOfBuilding-UOS/ 文件夹，即用\n- .deb：sudo dpkg -i 安装\n- SHA256SUMS：校验文件完整性"
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release edit "$TAG" --title "$TITLE" --notes "$NOTES"
+            # 显式清除 draft/prerelease：旧的草稿 Release 重建 tag 后 edit 会沿用草稿态，导致公开用户看不到下载文件
+            gh release edit "$TAG" --title "$TITLE" --notes "$NOTES" --draft=false --prerelease=false
             gh release upload "$TAG" dist/*.tar.gz dist/*.zip dist/*.deb dist/SHA256SUMS --clobber
           else
             gh release create "$TAG" \
